@@ -29,12 +29,11 @@ import numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.collections import LineCollection
-from matplotlib.patches import Rectangle
 from common import load_config
 import render
 from transit import transit_fingerprint
 
-BG, LINE, FAINT, FRAME = "#232326", "#ecebe4", "#48484a", "#6a6a6c"
+BG, LINE, FAINT = "#232326", "#ecebe4", "#48484a"
 DEAD, FOUR = "#ff6a3d", "#c8f31d"                     # less connected: orange; more connected: acid green
 REACH = ["#55555a", "#6b7a2c", "#a8c636", "#e9ff7a"]          # never .. all week
 LONG_LINK_M = 6000   # less-frequent links longer than this (express, commuter rail) are not drawn
@@ -138,7 +137,6 @@ def streets_job(cfg, city, rows):
                   and abs(d["x"] - c[0]) <= hw and abs(d["y"] - c[1]) <= hw]
             n_in += len(ns)
             ax.scatter([Gu.nodes[n]["x"] for n in ns], [Gu.nodes[n]["y"] for n in ns], s=size, color=colour, edgecolor=BG, linewidth=0.5, zorder=3)
-        ax.add_patch(Rectangle((c[0] - hw, c[1] - hw), 2 * hw, 2 * hw, fill=False, edgecolor=FRAME, linewidth=0.8, zorder=2))
         m = hw + 180; ax.set_xlim(c[0] - m, c[0] + m); ax.set_ylim(c[1] - m, c[1] + m); ax.set_aspect("equal"); ax.axis("off")
         fig.savefig(OUT / t["file"], facecolor=BG, pil_kwargs=WEBP); plt.close(fig)
         if sum(inner) < 15: t["flag"] = f"sparse: {sum(inner)} street segments in the square"
