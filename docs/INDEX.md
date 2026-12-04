@@ -101,6 +101,11 @@ most fragmented squares scored as well connected (one scored 1.12 on the 2
 of its 10 pairs that connected), and routes were confined to the square.
 The old version is a robustness variant.
 
+*Squares with no pairs:* in 12 of the 2,000 squares, no origin has a
+destination in the 400-1,200 m band. So circuity is not measured there, and
+the city's value averages its other squares. Those squares get no streets
+score of their own, rather than an imputed value.
+
 - **Why:** the only street indicator that sees *barriers*. A1-A3 look at
   each node on its own; a freeway, river or rail yard that cuts the grid
   leaves them unchanged but forces long detours, which A4 picks up.
