@@ -126,8 +126,8 @@ publisher. `config/config.yaml` lists the sources, and
 
 The GeoPackage is offered as a whole under the ODbL, © OpenStreetMap
 contributors, because its street layers are a database derived from
-OpenStreetMap. It is too large for git and is published with the release
-on Zenodo.
+OpenStreetMap. It is too large for git, so it is published as its own
+Zenodo record: [doi.org/10.5281/zenodo.24814194](https://doi.org/10.5281/zenodo.24814194).
 
 A full rerun needs about 15 GB of disk space and a few hours; see Run above.
 `cache/` and the raw files in `data/` are not in git.
