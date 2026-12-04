@@ -1,0 +1,528 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+/* City profiles: one urban area at a time, always read against the other 99.
+   Layout: picker and headline, score cards with a 100-city strip each, then
+   sections that each pair one sentence with one table or chart. */
+.cp { display: grid; gap: var(--cds-gap-xl); color: var(--color-fg); font-family: var(--font-anthropic-sans); }
+.cp h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+.cp h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.cp p { margin: 0; max-width: 70ch; line-height: 1.55; }
+.cp-section { display: grid; gap: var(--cds-gap-md); }
+.cp-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.cp-head { display: grid; gap: var(--cds-gap-sm); }
+.cp-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm); }
+.cp-pick label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .06em; }
+.cp-pick select { max-width: 100%; }
+.cp-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.cp-sub { color: var(--color-fg-muted); }
+.cp-cards { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.cp-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; min-width: 0; }
+.cp-card .cp-note { min-height: 2.6em; }
+.cp-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.cp-rank { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.cp-chart { position: relative; min-width: 0; }
+.cp-strip { min-height: 46px; }
+.cp-scatter { min-height: 260px; }
+.cp-periods { min-height: 250px; }
+.cp-dots { min-height: 34px; }
+.cp-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 4px 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; z-index: 3; }
+.cp-tip span { color: var(--cds-text-secondary); }
+.cp-tablewrap { overflow-x: auto; }
+.cp table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.cp th, .cp td { text-align: left; padding: 7px 12px 7px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.cp th { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cp .num { text-align: right; }
+.cp-unit { display: block; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.cp-twocol { display: grid; gap: var(--cds-gap-lg); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.cp-twocol > * { min-width: 0; display: grid; gap: var(--cds-gap-sm); }
+.cp-row { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: var(--cds-gap-sm); }
+.cp-rowlab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cp-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cp-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.cp-sw-suburb { background: var(--cds-chart-muted); }
+.cp-peers tbody tr { cursor: pointer; }
+.cp-peers tbody tr:hover td { background: var(--color-panel); }
+.cp-peers tr.cp-cur td { font-weight: var(--cds-font-weight-medium); }
+.cp-axis text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.cp-axis line, .cp-axis path { stroke: var(--cds-chart-axis); }
+.cp-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm); }
+.cp-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cp details { color: var(--color-fg-muted); }
+.cp details summary { cursor: pointer; }
+.cp dl { display: grid; gap: var(--cds-gap-xs) var(--cds-gap-md); grid-template-columns: minmax(0, 12em) minmax(0, 1fr); margin: var(--cds-gap-sm) 0 0; }
+.cp dt { color: var(--color-fg); }
+.cp dd { margin: 0; }
+.cp-fail { color: var(--color-bad); }
+@media (max-width: 520px) { .cp dl { grid-template-columns: 1fr; } }
+</style>
+
+<div class="cp">
+  <header class="cp-head" id="profile">
+    <div class="cp-pick">
+      <label for="cp-city">Urban area</label>
+      <select id="cp-city" class="dash-select" data-draw="city-select" aria-label="Urban area" data-source="cities"></select>
+    </div>
+    <h1 class="cp-title" data-draw="city-name">—</h1>
+    <p class="cp-sub" data-draw="city-sub">—</p>
+    <p data-draw="lead">—</p>
+  </header>
+
+  <section class="cp-section" id="scores">
+    <h2>Scores among the 100 largest urban areas</h2>
+    <p class="cp-note">Standard deviations from the average of the 100 (0). Each dot on a strip is one urban area; the blue one is this one.</p>
+    <div class="cp-cards">
+      <div class="cp-card" id="score-index">
+        <h3>Connectivity index</h3>
+        <p class="cp-note">Streets and transit, equal weight.</p>
+        <div class="cp-chart" data-draw="score" data-col="connectivity_index" data-rank="rank" data-source="cities">—</div>
+      </div>
+      <div class="cp-card" id="score-streets">
+        <h3>Streets</h3>
+        <p class="cp-note">Intersections, four-way share, dead ends, circuity.</p>
+        <div class="cp-chart" data-draw="score" data-col="pillar_streets" data-rank="rank_streets" data-source="cities">—</div>
+      </div>
+      <div class="cp-card" id="score-transit">
+        <h3>Transit</h3>
+        <p class="cp-note">Departures, frequent coverage, reach, over a service week.</p>
+        <div class="cp-chart" data-draw="score" data-col="pillar_transit" data-rank="rank_transit" data-source="cities">—</div>
+      </div>
+      <div class="cp-card" id="score-logistics">
+        <h3>Logistics</h3>
+        <p class="cp-note">Freight activity, beside the index, not in it. Higher means more freight.</p>
+        <div class="cp-chart" data-draw="score" data-col="pillar_logistics" data-rank="rank_logistics" data-source="cities">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-section" id="indicators">
+    <h2>The seven indicators</h2>
+    <p class="cp-note">Rank 1 is the most connected of the 100. Streets are measured in 20 neighbourhoods drawn by population; transit over 117 service hours a week.</p>
+    <div class="cp-tablewrap">
+      <table>
+        <thead><tr><th>Indicator</th><th class="num">This urban area</th><th class="num">Median of the 100</th><th class="num">Rank</th></tr></thead>
+        <tbody>
+          <tr><td>A1 Intersection density<span class="cp-unit">per km²</span></td><td class="num" data-draw="ind" data-col="intersection_density" data-what="value">—</td><td class="num" data-draw="ind" data-col="intersection_density" data-what="median">—</td><td class="num" data-draw="ind" data-col="intersection_density" data-what="rank">—</td></tr>
+          <tr><td>A2 Four-way intersections<span class="cp-unit">share of nodes</span></td><td class="num" data-draw="ind" data-col="share_4way" data-what="value">—</td><td class="num" data-draw="ind" data-col="share_4way" data-what="median">—</td><td class="num" data-draw="ind" data-col="share_4way" data-what="rank">—</td></tr>
+          <tr><td>A3 Dead ends<span class="cp-unit">share of nodes; fewer is better</span></td><td class="num" data-draw="ind" data-col="share_dead_end" data-what="value">—</td><td class="num" data-draw="ind" data-col="share_dead_end" data-what="median">—</td><td class="num" data-draw="ind" data-col="share_dead_end" data-what="rank">—</td></tr>
+          <tr><td>A4 Route circuity<span class="cp-unit">network ÷ straight-line distance; lower is better</span></td><td class="num" data-draw="ind" data-col="route_circuity" data-what="value">—</td><td class="num" data-draw="ind" data-col="route_circuity" data-what="median">—</td><td class="num" data-draw="ind" data-col="route_circuity" data-what="rank">—</td></tr>
+          <tr><td>B1 Transit departures<span class="cp-unit">per hour per km², neighbourhood average</span></td><td class="num" data-draw="ind" data-col="service_intensity" data-what="value">—</td><td class="num" data-draw="ind" data-col="service_intensity" data-what="median">—</td><td class="num" data-draw="ind" data-col="service_intensity" data-what="rank">—</td></tr>
+          <tr><td>B2 Near frequent transit<span class="cp-unit">share of residents, every 15 min or better</span></td><td class="num" data-draw="ind" data-col="frequent_coverage" data-what="value">—</td><td class="num" data-draw="ind" data-col="frequent_coverage" data-what="median">—</td><td class="num" data-draw="ind" data-col="frequent_coverage" data-what="rank">—</td></tr>
+          <tr><td>B3 Transit reach<span class="cp-unit">residents 3-15 km away reached in 45 min</span></td><td class="num" data-draw="ind" data-col="transit_reach" data-what="value">—</td><td class="num" data-draw="ind" data-col="transit_reach" data-what="median">—</td><td class="num" data-draw="ind" data-col="transit_reach" data-what="rank">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="cp-section" id="driving">
+    <h2>Driving</h2>
+    <div class="cp-twocol">
+      <div>
+        <p>Residents drive <b data-draw="vmt">—</b> vehicle-miles a day per person, <span data-draw="vmt-rank">—</span> of the 100.</p>
+        <p>For a city with its connectivity, size, density, income and freight, the stage 2 model predicts <b data-draw="vmt-pred">—</b>: this one drives <b data-draw="vmt-diff">—</b>.</p>
+        <p>At 400 g of CO2 a vehicle-mile, that is <b data-draw="co2">—</b> kg per person per day.</p>
+        <p class="cp-note">FHWA Highway Statistics 2024 (HM-72): every vehicle on the area's roads, trucks and through traffic included.</p>
+      </div>
+      <div>
+        <h3>Vehicle-miles per person against connectivity</h3>
+        <div class="cp-chart cp-scatter" id="vmt-chart" data-draw="vmt-chart" data-source="cities">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-section" id="transit-week">
+    <h2>Transit through the week</h2>
+    <p><span data-draw="feeds">—</span></p>
+    <div class="cp-controls">
+      <label for="cp-measure">Show</label>
+      <select id="cp-measure" class="dash-select" aria-label="Transit measure">
+        <option value="frequent_coverage">Residents near frequent transit</option>
+        <option value="service_intensity">Departures per hour per km²</option>
+        <option value="transit_reach">Residents 3-15 km away reached in 45 min</option>
+      </select>
+    </div>
+    <div class="cp-chart cp-periods" id="periods-chart" data-draw="periods" data-source="periods period_medians">—</div>
+    <p class="cp-note">Bars: this urban area. Ticks: the median of the 100 in the same period. Each feed read over its 8 full-service weeks nearest 25 November 2026.</p>
+  </section>
+
+  <section class="cp-section" id="central-suburbs">
+    <h2>Central city and suburbs</h2>
+    <p>Its central cities, <span data-draw="title-cities">—</span>, hold <b data-draw="central-share">—</b> of its residents.</p>
+    <p id="cs-gap">Central-city neighbourhoods score <b data-draw="gap-streets">—</b> on streets and <b data-draw="gap-transit">—</b> on transit against suburban ones, in index units.</p>
+    <p id="cs-none" hidden>Too few sampled neighbourhoods fall on one side (under three) to compare central city and suburbs.</p>
+    <div class="cp-legend"><span><i class="cp-sw cp-sw-central"></i>Central city</span><span><i class="cp-sw cp-sw-suburb"></i>Suburb</span></div>
+    <div class="cp-rows" id="squares-chart" data-source="squares">
+      <div class="cp-row"><span class="cp-rowlab">Streets</span><div class="cp-chart cp-dots" data-draw="squares" data-col="streets_score">—</div></div>
+      <div class="cp-row"><span class="cp-rowlab">Transit</span><div class="cp-chart cp-dots" data-draw="squares" data-col="transit_score">—</div></div>
+    </div>
+    <p class="cp-note">Each dot is one of the 20 sampled neighbourhoods, scored in the index's units. Central: the tract's population centre lies in a city named in the metro's OMB title. A city's own gap rests on few neighbourhoods, so read it as indicative.</p>
+  </section>
+
+  <section class="cp-section" id="metro-region">
+    <h2>Its metro region</h2>
+    <p data-draw="region-line">—</p>
+    <div class="cp-tablewrap" id="peers-wrap">
+      <table class="cp-peers" data-source="cities" data-row-key="slug">
+        <thead><tr><th data-field="name">Urban area</th><th data-field="ua_role">Role</th><th class="num" data-field="connectivity_index">Index</th><th class="num" data-field="rank">Rank</th><th class="num" data-field="dvmt_per_capita">VMT per person</th></tr></thead>
+        <tbody data-draw="peers"></tbody>
+      </table>
+    </div>
+    <p class="cp-note" id="peers-note">Select a row to open that urban area. Core: the area holding most of the metro's central-city residents; suburban: a fragment of a larger metro.</p>
+  </section>
+
+  <details id="definitions">
+    <summary>How the scores are made</summary>
+    <dl>
+      <dt>Urban area</dt><dd>A 2020 Census urban area: the continuous built-up area, drawn the same way everywhere. The 100 largest with FHWA driving data.</dd>
+      <dt>Neighbourhoods</dt><dd>20 census tracts per urban area, drawn in proportion to population; each is the 2 km square around the tract's population centre.</dd>
+      <dt>Scores</dt><dd>Each indicator is standardised across the 100 urban areas and capped at ±3; pillars average their indicators, and the index averages the two pillars. 0 is the average urban area.</dd>
+      <dt>Transit week</dt><dd>Weekdays 06:00-23:00 and weekends 07:00-23:00, in eight periods weighted by their hours.</dd>
+      <dt>Predicted VMT</dt><dd>Log vehicle-miles per person on the index, log population, log density, log median income and the logistics pillar, fitted across the 100.</dd>
+      <dt>Metro region</dt><dd>The OMB combined statistical area, or the metropolitan area where there is none.</dd>
+    </dl>
+  </details>
+</div>
+
+<script>
+// derived figures readers can trace: medians across the 100
+dash.calc('medians', {
+  inputs: ['cities'], title: 'Median of the 100 urban areas',
+  description: 'The median urban area on each indicator and on driving.',
+  fn: (cities) => [Object.fromEntries(['intersection_density', 'share_4way', 'share_dead_end', 'route_circuity',
+    'service_intensity', 'frequent_coverage', 'transit_reach', 'dvmt_per_capita']
+    .map((k) => [k, d3.median(cities, (r) => r[k])]))],
+});
+dash.calc('period_medians', {
+  inputs: ['periods'], title: 'Median urban area by period',
+  description: 'The median of the 100 urban areas in each service period.',
+  fn: (periods) => d3.groups(periods, (r) => r.period).map(([period, g]) => ({
+    period, label: g[0].label, order: g[0].order,
+    service_intensity: d3.median(g, (r) => r.service_intensity),
+    frequent_coverage: d3.median(g, (r) => r.frequent_coverage),
+    transit_reach: d3.median(g, (r) => r.transit_reach) })),
+});
+</script>
+
+<script>
+(function () {
+  const DEFAULT = 'chicago-il-in';
+  const accent = () => dash.colors[0];
+  const f2 = d3.format('+.2f'), f1 = d3.format('.1f'), pct = d3.format('.1%'), int = d3.format(',');
+  const ordinal = (n) => { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+  const INDS = {
+    intersection_density: { fmt: f1 }, share_4way: { fmt: pct }, share_dead_end: { fmt: pct },
+    route_circuity: { fmt: d3.format('.2f') }, service_intensity: { fmt: f1 },
+    frequent_coverage: { fmt: pct }, transit_reach: { fmt: pct },
+  };
+  const MEASURES = {
+    frequent_coverage: { fmt: d3.format('.0%'), tick: d3.format('.0%'), unit: 'of residents' },
+    service_intensity: { fmt: f1, tick: d3.format('~s'), unit: 'departures per hour per km²' },
+    transit_reach: { fmt: d3.format('.1%'), tick: d3.format('.0%'), unit: 'reached in 45 min' },
+  };
+
+  // a city named in the link opens first
+  const fromLink = (location.hash || '').slice(1);
+  if (/^[a-z0-9-]+$/.test(fromLink) && fromLink !== (dash.params().city || DEFAULT)) dash.setParams({ city: fromLink });
+
+  function pick() {
+    const c = dash.data('cities');
+    if (c.status !== 'ok' || !c.data.length) return { status: c.status };
+    const slug = dash.params().city || DEFAULT;
+    const row = c.data.find((r) => r.slug === slug) || c.data.find((r) => r.slug === DEFAULT) || c.data[0];
+    return { status: 'ok', rows: c.data, row };
+  }
+  const where = (row) => 'slug=' + row.slug;   // slugs are a-z, 0-9 and hyphens: nothing to encode
+  function marked(tag, text, source, field, w) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    el.dataset.source = source; el.dataset.field = field;
+    if (w) el.dataset.where = w; else el.dataset.row = '0';
+    return el;
+  }
+  function waiting(el, s) {
+    el.classList.toggle('dash-skeleton', s === 'loading');
+    if (s !== 'ok') {
+      el.replaceChildren(s === 'error' ? Object.assign(document.createElement('span'), { className: 'cp-fail', textContent: 'The profiles data did not load.' }) : '—');
+      return true;
+    }
+    return false;
+  }
+  function select(slug) {
+    dash.setParams({ city: slug });
+    dash.setLink(slug);
+  }
+  function tooltip(box) {
+    const tip = document.createElement('div');
+    tip.className = 'cp-tip'; tip.hidden = true; box.appendChild(tip);
+    return {
+      show(x, y, head, rest) {
+        tip.replaceChildren(document.createTextNode(head), ...(rest ? [document.createTextNode(' '), Object.assign(document.createElement('span'), { textContent: rest })] : []));
+        tip.hidden = false;
+        const w = tip.offsetWidth, bw = box.clientWidth;
+        tip.style.left = Math.max(0, Math.min(bw - w, x - w / 2)) + 'px';
+        tip.style.top = Math.max(0, y - tip.offsetHeight - 10) + 'px';
+      },
+      hide() { tip.hidden = true; },
+    };
+  }
+  function svgIn(el, h, label) {
+    const w = Math.max(240, el.clientWidth);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('width', '100%').attr('height', h)
+      .attr('role', 'img').attr('aria-label', label).style('display', 'block').style('overflow', 'visible');
+    return { svg, w };
+  }
+
+  // swatch colour for central-city dots follows the series colour
+  document.querySelectorAll('.cp-sw-central').forEach((e) => { e.style.background = accent(); });
+  document.querySelectorAll('#cp-measure').forEach((s) => s.addEventListener('change', () => dash.draw('periods')));
+
+  // show the right sentence and hide an empty table, before the drawings run
+  dash.onData(() => {
+    const p = pick();
+    if (p.status !== 'ok') return;
+    const hasGap = p.row.streets_score_gap != null;
+    document.querySelectorAll('#cs-gap').forEach((e) => { e.hidden = !hasGap; });
+    document.querySelectorAll('#cs-none').forEach((e) => { e.hidden = hasGap; });
+    const several = p.row.region_size > 1;
+    document.querySelectorAll('#peers-wrap, #peers-note').forEach((e) => { e.hidden = !several; });
+  });
+
+  dash.draw('city-select', (sel) => {
+    const c = dash.data('cities');
+    if (c.status !== 'ok') { sel.replaceChildren(); return; }
+    const rows = c.data;
+    const multi = d3.groups(rows.filter((r) => r.region_size > 1), (r) => r.region_title)
+      .sort((a, b) => d3.ascending(a[0], b[0]));
+    const groups = multi.map(([title, g]) => {
+      const og = document.createElement('optgroup'); og.label = title;
+      g.sort((a, b) => a.rank - b.rank).forEach((r) => og.appendChild(new Option(r.name, r.slug)));
+      return og;
+    });
+    const rest = document.createElement('optgroup'); rest.label = 'Other urban areas';
+    rows.filter((r) => r.region_size <= 1).sort((a, b) => d3.ascending(a.name, b.name))
+      .forEach((r) => rest.appendChild(new Option(r.name, r.slug)));
+    sel.replaceChildren(...groups, rest);
+    sel.value = pick().row.slug;
+    sel.onchange = () => select(sel.value);
+  });
+
+  dash.draw('city-name', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    el.replaceChildren(marked('span', p.row.name, 'cities', 'name', where(p.row)));
+  });
+
+  dash.draw('city-sub', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const r = p.row, w = where(r);
+    el.replaceChildren(marked('span', int(r.population), 'cities', 'population', w), ' people (2020), the ',
+      marked('span', ordinal(r.rank_population), 'cities', 'rank_population', w), ' largest of the 100; ',
+      r.ua_role === 'core' ? 'the core urban area' : 'a suburban urban area', ' of the ',
+      marked('span', r.cbsa_title, 'cities', 'cbsa_title', w), ' metro.');
+  });
+
+  dash.draw('lead', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const r = p.row, w = where(r), side = (v) => (v >= 0 ? 'above' : 'below');
+    const diff = r.vmt_vs_predicted_pct;
+    el.replaceChildren(r.short_name, ' ranks ', marked('b', ordinal(r.rank), 'cities', 'rank', w),
+      ' of 100 on connectivity: ', side(r.pillar_streets), ' average on streets (',
+      marked('span', f2(r.pillar_streets), 'cities', 'pillar_streets', w), ') and ', side(r.pillar_transit),
+      ' average on transit (', marked('span', f2(r.pillar_transit), 'cities', 'pillar_transit', w),
+      '). Its residents drive ', marked('span', f1(r.dvmt_per_capita), 'cities', 'dvmt_per_capita', w),
+      ' vehicle-miles a day, ', marked('span', d3.format('.0f')(Math.abs(diff)) + '%', 'cities', 'vmt_vs_predicted_pct', w),
+      diff >= 0 ? ' more' : ' less', ' than predicted for its connectivity and size.');
+  });
+
+  dash.draw('score', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const col = el.dataset.col, rk = el.dataset.rank, r = p.row, w = where(r);
+    const top = document.createElement('div');
+    top.append(marked('div', f2(r[col]), 'cities', col, w));
+    top.firstChild.className = 'cp-big';
+    const rankLine = document.createElement('div'); rankLine.className = 'cp-rank';
+    rankLine.append(marked('span', ordinal(r[rk]), 'cities', rk, w), ' of 100');
+    top.append(rankLine);
+    const box = document.createElement('div'); box.className = 'cp-chart cp-strip';
+    el.replaceChildren(top, box);
+    const vals = p.rows.filter((d) => d[col] != null);
+    const { svg, w: W } = svgIn(box, 46, `${r.name} against the 100 urban areas`);
+    const x = d3.scaleLinear().domain(d3.extent(vals, (d) => d[col])).nice().range([6, W - 6]);
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', 30)
+      .style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '2 3');
+    svg.append('g').selectAll('circle').data(vals.filter((d) => d.slug !== r.slug)).join('circle')
+      .attr('cx', (d) => x(d[col])).attr('cy', 17).attr('r', 3.5)
+      .style('fill', 'var(--cds-chart-muted)').style('fill-opacity', 0.55);
+    svg.append('circle').attr('cx', x(r[col])).attr('cy', 17).attr('r', 6.5)
+      .style('fill', accent()).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+    const ax = svg.append('g').attr('class', 'cp-axis').attr('transform', 'translate(0,34)');
+    ax.call(d3.axisBottom(x).ticks(4).tickSize(0).tickFormat(d3.format('+~g')));
+    ax.select('.domain').remove();
+    box.appendChild(svg.node());
+    const tip = tooltip(box);
+    svg.on('pointermove', (ev) => {
+      const [mx] = d3.pointer(ev);
+      const d = d3.least(vals, (v) => Math.abs(x(v[col]) - mx));
+      if (d) tip.show(x(d[col]), 8, d.short_name, f2(d[col]));
+    }).on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('ind', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const col = el.dataset.col, what = el.dataset.what, r = p.row;
+    if (what === 'value') el.replaceChildren(marked('span', INDS[col].fmt(r[col]), 'cities', col, where(r)));
+    else if (what === 'rank') el.replaceChildren(marked('span', String(r['rank_' + col]), 'cities', 'rank_' + col, where(r)));
+    else {
+      const m = dash.data('medians');
+      if (m.status !== 'ok' || !m.data) { el.replaceChildren('—'); return; }
+      el.replaceChildren(marked('span', INDS[col].fmt(m.data[0][col]), 'medians', col));
+    }
+  });
+
+  dash.draw('vmt', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', f1(p.row.dvmt_per_capita), 'cities', 'dvmt_per_capita', where(p.row))); });
+  dash.draw('vmt-rank', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    el.replaceChildren('the ', marked('span', ordinal(p.row.rank_vmt), 'cities', 'rank_vmt', where(p.row)), ' lowest');
+  });
+  dash.draw('vmt-pred', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', f1(p.row.pred_vmt), 'cities', 'pred_vmt', where(p.row))); });
+  dash.draw('vmt-diff', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const d = p.row.vmt_vs_predicted_pct;
+    el.replaceChildren(marked('span', d3.format('.0f')(Math.abs(d)) + '%', 'cities', 'vmt_vs_predicted_pct', where(p.row)), d >= 0 ? ' more' : ' less');
+  });
+  dash.draw('co2', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', f1(p.row.co2_kg_per_person_day), 'cities', 'co2_kg_per_person_day', where(p.row))); });
+
+  dash.draw('vmt-chart', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const r = p.row, rows = p.rows;
+    const H = 260, m = { l: 36, r: 12, t: 12, b: 34 };
+    const { svg, w: W } = svgIn(el, H, `Vehicle-miles per person against the connectivity index; ${r.name} highlighted`);
+    const x = d3.scaleLinear().domain(d3.extent(rows, (d) => d.connectivity_index)).nice().range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent(rows, (d) => d.dvmt_per_capita)).nice().range([H - m.b, m.t]);
+    svg.append('g').attr('class', 'cp-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(d3.format('+~g')));
+    svg.append('g').attr('class', 'cp-axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+    svg.append('text').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)').text('connectivity index →');
+    svg.append('g').selectAll('circle').data(rows.filter((d) => d.slug !== r.slug)).join('circle')
+      .attr('cx', (d) => x(d.connectivity_index)).attr('cy', (d) => y(d.dvmt_per_capita)).attr('r', 3.5)
+      .style('fill', 'var(--cds-chart-muted)').style('fill-opacity', 0.6);
+    const cx = x(r.connectivity_index), cy = y(r.dvmt_per_capita);
+    svg.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 6.5).style('fill', accent()).style('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+    const lab = svg.append('text').attr('y', cy - 10).style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').text(r.short_name);
+    el.replaceChildren(svg.node());
+    const lw = lab.node().getComputedTextLength();
+    lab.attr('x', Math.max(m.l, Math.min(W - m.r - lw, cx - lw / 2)));
+    const tip = tooltip(el);
+    svg.on('pointermove', (ev) => {
+      const [mx, my] = d3.pointer(ev);
+      const d = d3.least(rows, (v) => Math.hypot(x(v.connectivity_index) - mx, y(v.dvmt_per_capita) - my));
+      if (d) tip.show(x(d.connectivity_index), y(d.dvmt_per_capita), d.short_name, `${f1(d.dvmt_per_capita)} mi/day, index ${f2(d.connectivity_index)}`);
+    }).on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('feeds', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const r = p.row, w = where(r);
+    const parts = [marked('span', String(r.feeds_used), 'cities', 'feeds_used', w), ' transit feeds serve it, read for every trip between 06:00 and 23:00'];
+    if (r.feeds_failed) parts.push('; ', marked('span', String(r.feeds_failed), 'cities', 'feeds_failed', w), ' more were unusable or outside the city');
+    if (r.feed_copies) parts.push('; ', marked('span', String(r.feed_copies), 'cities', 'feed_copies', w), r.feed_copies === 1 ? ' pair of feeds published the same service and was counted once' : ' pairs of feeds published the same service and were counted once');
+    parts.push('.');
+    el.replaceChildren(...parts);
+  });
+
+  dash.draw('periods', (el) => {
+    const p = pick(), per = dash.data('periods'), med = dash.data('period_medians');
+    const s = p.status !== 'ok' ? p.status : per.status !== 'ok' ? per.status : med.status;
+    if (waiting(el, s)) return;
+    const key = document.querySelector('#cp-measure')?.value || 'frequent_coverage';
+    const M = MEASURES[key];
+    const rows = per.data.filter((d) => d.slug === p.row.slug).sort((a, b) => a.order - b.order);
+    const meds = new Map(med.data.map((d) => [d.period, d]));
+    const H = 28 * rows.length + 30, m = { l: 112, r: 52, t: 6, b: 24 };
+    const { svg, w: W } = svgIn(el, H, `${M.unit} by service period, ${p.row.name} against the median urban area`);
+    const max = d3.max([...rows.map((d) => d[key]), ...med.data.map((d) => d[key])]) || 1;
+    const x = d3.scaleLinear().domain([0, max]).nice().range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map((d) => d.period)).range([m.t, H - m.b]).padding(0.28);
+    svg.append('g').attr('class', 'cp-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l - m.r) / 90))).tickFormat(M.tick));
+    svg.append('g').selectAll('line').data(x.ticks(Math.max(2, Math.floor((W - m.l - m.r) / 90)))).join('line')
+      .attr('x1', (t) => x(t)).attr('x2', (t) => x(t)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-grid)');
+    const g = svg.append('g').attr('data-source', 'periods');
+    g.selectAll('text.lab').data(rows).join('text').attr('class', 'lab').attr('x', m.l - 8).attr('y', (d) => y(d.period) + y.bandwidth() / 2)
+      .attr('dy', '0.35em').attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)').text((d) => d.label);
+    g.selectAll('rect').data(rows).join('rect').attr('x', m.l).attr('y', (d) => y(d.period)).attr('height', y.bandwidth())
+      .attr('width', (d) => Math.max(0, x(d[key]) - m.l)).attr('rx', 2).style('fill', accent());
+    g.selectAll('text.val').data(rows).join('text').attr('class', 'val').attr('x', (d) => x(d[key]) + 6).attr('y', (d) => y(d.period) + y.bandwidth() / 2)
+      .attr('dy', '0.35em').style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').style('font-variant-numeric', 'tabular-nums').text((d) => M.fmt(d[key]));
+    g.selectAll('line.med').data(rows).join('line').attr('class', 'med')
+      .attr('x1', (d) => x(meds.get(d.period)?.[key] ?? 0)).attr('x2', (d) => x(meds.get(d.period)?.[key] ?? 0))
+      .attr('y1', (d) => y(d.period) - 3).attr('y2', (d) => y(d.period) + y.bandwidth() + 3)
+      .style('stroke', 'var(--color-fg)').attr('stroke-width', 2);
+    el.replaceChildren(svg.node());
+    // a value printed past the right edge moves inside its bar
+    g.selectAll('text.val').each(function (d) {
+      const len = this.getComputedTextLength();
+      if (x(d[key]) + 6 + len > W) d3.select(this).attr('x', x(d[key]) - 6).attr('text-anchor', 'end').style('fill', 'var(--color-bg)');
+    });
+    const tip = tooltip(el);
+    svg.on('pointermove', (ev) => {
+      const [, my] = d3.pointer(ev);
+      const d = rows.find((v) => my >= y(v.period) - 4 && my <= y(v.period) + y.bandwidth() + 4);
+      if (!d) return tip.hide();
+      tip.show(x(d[key]), y(d.period), d.label, `${M.fmt(d[key])}; median ${M.fmt(meds.get(d.period)?.[key])}`);
+    }).on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('title-cities', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', String(p.row.title_cities).replace(/; /g, ', '), 'cities', 'title_cities', where(p.row))); });
+  dash.draw('central-share', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', d3.format('.0%')(p.row.central_share), 'cities', 'central_share', where(p.row))); });
+  dash.draw('gap-streets', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', p.row.streets_score_gap == null ? '—' : f2(p.row.streets_score_gap), 'cities', 'streets_score_gap', where(p.row))); });
+  dash.draw('gap-transit', (el) => { const p = pick(); if (waiting(el, p.status)) return; el.replaceChildren(marked('span', p.row.transit_score_gap == null ? '—' : f2(p.row.transit_score_gap), 'cities', 'transit_score_gap', where(p.row))); });
+
+  dash.draw('squares', (el) => {
+    const p = pick(), sq = dash.data('squares');
+    const s = p.status !== 'ok' ? p.status : sq.status;
+    if (waiting(el, s)) return;
+    const col = el.dataset.col;
+    const mine = sq.data.filter((d) => d.slug === p.row.slug && d[col] != null);
+    const both = sq.data.filter((d) => d.slug === p.row.slug).flatMap((d) => [d.streets_score, d.transit_score]).filter((v) => v != null);
+    const H = 34;
+    const { svg, w: W } = svgIn(el, H, `${col === 'streets_score' ? 'Streets' : 'Transit'} scores of the 20 sampled neighbourhoods`);
+    const x = d3.scaleLinear().domain(d3.extent([...both, 0])).nice().range([8, W - 8]);
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 2).attr('y2', H - 2).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '2 3');
+    svg.append('line').attr('x1', 8).attr('x2', W - 8).attr('y1', H / 2).attr('y2', H / 2).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('circle').data(mine.sort((a, b) => (a.location === 'central') - (b.location === 'central'))).join('circle')
+      .attr('cx', (d) => x(d[col])).attr('cy', H / 2).attr('r', 6)
+      .style('fill', (d) => (d.location === 'central' ? accent() : 'var(--cds-chart-muted)'))
+      .style('fill-opacity', (d) => (d.location === 'central' ? 0.9 : 0.75))
+      .style('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+    el.replaceChildren(svg.node());
+    const tip = tooltip(el);
+    svg.on('pointermove', (ev) => {
+      const [mx] = d3.pointer(ev);
+      const d = d3.least(mine, (v) => Math.abs(x(v[col]) - mx));
+      if (d) tip.show(x(d[col]), 0, d.location === 'central' ? 'Central city' : 'Suburb', `tract ${d.tract}: ${f2(d[col])}`);
+    }).on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('region-line', (el) => {
+    const p = pick(); if (waiting(el, p.status)) return;
+    const r = p.row, w = where(r);
+    if (r.region_size > 1) el.replaceChildren('The ', marked('span', r.region_title, 'cities', 'region_title', w), ' region holds ',
+      marked('span', String(r.region_size), 'cities', 'region_size', w), ' of the 100 urban areas:');
+    else el.replaceChildren('It is the only one of the 100 urban areas in the ', marked('span', r.region_title, 'cities', 'region_title', w), ' region.');
+  });
+
+  dash.draw('peers', (tb) => {
+    const p = pick();
+    if (p.status !== 'ok') { tb.replaceChildren(); return; }
+    const rows = p.rows.filter((d) => d.metro_region === p.row.metro_region).sort((a, b) => a.rank - b.rank);
+    tb.replaceChildren(...rows.map((d) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = d.slug;
+      if (d.slug === p.row.slug) tr.className = 'cp-cur';
+      [d.name, d.ua_role, f2(d.connectivity_index), String(d.rank), f1(d.dvmt_per_capita)].forEach((t, i) => {
+        const td = document.createElement('td'); td.textContent = t; if (i >= 2) td.className = 'num'; tr.appendChild(td);
+      });
+      tr.addEventListener('click', () => select(d.slug));
+      return tr;
+    }));
+  });
+})();
+</script>

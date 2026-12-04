@@ -1,0 +1,18 @@
+.venv
+__pycache__/
+cache/
+*.part
+
+# Raw inputs are fetched by the scripts and not redistributed (see README,
+# "Code and data availability"). The processed tables are small and public.
+data/*
+!data/processed/
+data/processed/*
+!data/processed/*.csv
+
+# Results are published, except the 130 MB atlas of pictures, which
+# src/render.py rebuilds.
+outputs/report/atlas/
+
+# The GeoPackage (about 0.5 GB) is published on Zenodo; src/export_gpkg.py rebuilds it.
+outputs/gis/

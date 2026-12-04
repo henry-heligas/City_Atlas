@@ -1,0 +1,248 @@
+# City connectivity study: every setting in one place.
+# Entries marked PLACEHOLDER are guesses awaiting a checked source
+# (docs/ASSUMPTIONS.md says why each value is what it is).
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  outputs: outputs
+  osmnx_cache: cache/osmnx
+
+sources:
+  # 2020 Census urban areas: name, population, land area (one row per area)
+  ua_list: https://www2.census.gov/geo/docs/reference/ua/2020_Census_ua_list_all.xlsx
+  # 2020 urban-area polygons (TIGER/Line 2023 vintage, the 2020 delineation)
+  ua_polygons: https://www2.census.gov/geo/tiger/TIGER2023/UAC/tl_2023_us_uac20.zip
+  # 2020 tract population and population-weighted centre (one row per tract)
+  tract_centroids: https://www2.census.gov/geo/docs/reference/cenpop2020/tract/CenPop2020_Mean_TR.txt
+  # FHWA Highway Statistics 2024, table HM-72: daily vehicle-miles per person
+  # for each federal-aid urbanized area, on the 2020 urban areas
+  fhwa_hm72: https://www.fhwa.dot.gov/policyinformation/statistics/2024/xls/hm72.xlsx
+  # ACS 2019-2023 5-year summary files, every geography (stage 2 controls):
+  # median household income, and means of transportation to work
+  acs_income: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19013.dat
+  acs_commute: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08301.dat
+  # Logistics pillar: County Business Patterns 2023 (employees by county and
+  # industry); Connecticut's 2023 tracts, to place its 2020 tracts in the
+  # planning regions CBP now reports by; BTS NTAD rail-truck intermodal
+  # terminals (TOFC/COFC). An entry with `file` is saved under that name.
+  cbp_county: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip
+  ct_tracts_2023: https://www2.census.gov/geo/tiger/TIGER2023/TRACT/tl_2023_09_tract.zip
+  intermodal_rail:
+    url: https://services.arcgis.com/xOi1kZaI0eWDREZv/ArcGIS/rest/services/NTAD_Intermodal_Freight_Facilities_Rail_TOFC_COFC/FeatureServer/0/query?where=1%3D1&outFields=*&f=geojson
+    file: ntad_intermodal_rail.geojson
+  # Metro areas and central cities (src/metro.py): OMB's July 2023
+  # delineation (counties -> CBSA and CSA), its principal cities, and 2023
+  # place boundaries (cartographic, 1:500k) to place tracts inside them.
+  omb_cbsa: https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx
+  omb_principal_cities: https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list2_2023.xlsx
+  places: https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_place_500k.zip
+
+# ---------------------------------------------------------------------------
+# STAGE 1: which cities, and where in them
+# ---------------------------------------------------------------------------
+sample:
+  # Frame: 2020 urban areas of at least this many people that FHWA reports in
+  # HM-72 (so every sampled city has an observed VMT figure for stage 2).
+  min_population: 50000
+  # The 50 states and DC only: territories left out (San Juan was drawn).
+  exclude_states: [PR, GU, VI, AS, MP]
+  seed: 20261125
+  # "largest": the n largest urban areas in the frame (415,000+ people).
+  # "stratified": n per population band (below), drawn at random.
+  # The 2020 delineation split some suburbs into their own urban areas, so
+  # "largest" includes seven suburban fragments of bigger metros (Mission
+  # Viejo, Concord--Walnut Creek, Temecula, McKinney--Frisco,
+  # Denton--Lewisville, Phoenix West, Kissimmee). They are kept: real urban
+  # areas, and the newer suburban form the study needs to see.
+  method: largest
+  n_largest: 100
+  bands:
+    - {min: 50000,   max: 100000,   n: 20}
+    - {min: 100000,  max: 250000,   n: 20}
+    - {min: 250000,  max: 600000,   n: 20}
+    - {min: 600000,  max: 1500000,  n: 20}
+    - {min: 1500000, max: null,     n: 20}
+  # Always in the sample (exact 2020 Census names).
+  always_include:
+    - "Chicago, IL--IN"
+  # Neighbourhoods measured per city: census tracts drawn with probability
+  # proportional to population, so the city average describes the street
+  # network the average resident lives on, not the average square mile.
+  points_per_city: 20
+
+network:
+  # Where streets come from. "local": state-wide Geofabrik extracts, cut by
+  # src/osm_extract.py (one dated snapshot, ~2.5 s a neighbourhood).
+  # "overpass": live queries through OSMnx (about 150 s each when tested).
+  source: local
+  # OSMnx network type. "drive" is the most evenly mapped across US cities
+  # (TIGER import); "walk" adds footpaths but their mapping varies by city.
+  network_type: drive
+  # Each neighbourhood is a square this far from its centre in each direction
+  # (1000 m -> 2 km x 2 km = 4 km2).
+  half_width_m: 1000
+  # Nodes closer than this are one intersection (divided roads, slip lanes).
+  consolidate_tolerance_m: 10
+  # Route circuity: network distance / straight-line distance between node
+  # pairs, both within the inner share of the square. Routes may use the
+  # square's 500 m margin, so a path is not cut off at the square's edge.
+  # Each pair's detour is capped at detour_cap, and a pair with no route
+  # inside the square and its margin counts at the cap: leaving that area
+  # and coming back means at least a 2.5x (1,200 m pair) to 5.5x (400 m pair)
+  # detour, so 4 sits inside that range. Without it, the most fragmented
+  # squares scored as well connected (unreachable pairs were dropped).
+  circuity:
+    origins: 40
+    min_m: 400
+    max_m: 1200
+    inner_fraction: 0.6
+    detour_cap: 4
+
+# ---------------------------------------------------------------------------
+# THE INDEX (docs/INDEX.md): indicators -> pillars -> index
+# Each indicator is oriented (sign: +1 more is more connected, -1 less),
+# scaled to a z-score across the cities, capped at +/- outlier_cap_z, and
+# averaged with equal weight inside its pillar. Pillars are re-scaled to
+# equal spread and combined with these weights.
+# ---------------------------------------------------------------------------
+index:
+  outlier_cap_z: 3
+  # Indicators of one pillar correlated above redundancy_r across the cities
+  # measure one thing twice: with merge_redundant they are averaged into one
+  # before the pillar mean (docs/INDEX.md, step 5), so they do not get double
+  # weight. Frequent coverage and transit reach (0.93) are, since 26 Nov 2026.
+  redundancy_r: 0.9
+  merge_redundant: true
+  pillars:
+    streets:
+      weight: 0.5
+      indicators:
+        log_intersection_density: 1
+        share_4way: 1
+        share_dead_end: -1
+        route_circuity: -1
+    transit:
+      weight: 0.5
+      indicators:
+        log_service_intensity: 1
+        frequent_coverage: 1
+        transit_reach: 1
+  # Scored the same way but kept OUT of the index: reported beside it and used
+  # as a stage 2 control (docs/INDEX.md, pillar C). Higher = more freight.
+  side_pillars:
+    logistics:
+      indicators:
+        log_freight_jobs_per_1000: 1
+        freeway_lane_miles_per_1000: 1
+        log_intermodal_km: -1
+
+# ---------------------------------------------------------------------------
+# LOGISTICS LAYER (docs/INDEX.md, pillar C)
+# ---------------------------------------------------------------------------
+logistics:
+  # Truck transportation, couriers and messengers, warehousing and storage.
+  # CBP leaves out rail (482) and the self-employed.
+  naics: ["484", "492", "493"]
+
+# ---------------------------------------------------------------------------
+# TRANSIT LAYER (docs/INDEX.md, pillar B)
+# ---------------------------------------------------------------------------
+transit:
+  catalogue: https://files.mobilitydatabase.org/feeds_v2.csv
+  # Catalogue statuses used. "inactive" = no longer tracked by the catalogue
+  # (MARTA, Milwaukee and Memphis are); its last copy is read.
+  feed_statuses: [active, inactive]
+  # A feed is used for a city if its bounding box overlaps the urban area and
+  # is no larger than this many times the city's own box (but always allowed
+  # up to min_feed_box_deg2 square degrees, so small cities keep their
+  # metro-wide operators). National carriers (Amtrak, Flixbus, Megabus) run
+  # 150-400x; Denver's RTD is 20x (it reaches Boulder and Longmont), so 10
+  # was too tight. Intercity feeds that pass add a few infrequent departures
+  # and are de-duplicated when departures are counted.
+  max_feed_box_ratio: 100
+  min_feed_box_deg2: 4
+  parallel_downloads: 4
+  # Which timetables are read. Fixed, so a rerun on another day reads the same
+  # service: each feed is read over the `weeks` full weeks (Monday-Sunday) of
+  # its own calendar nearest reference_date, and every trip is weighted by
+  # how many days of each type it runs in those weeks. The feeds were
+  # downloaded 25 November 2026.
+  reference_date: 2026-11-25
+  weeks: 8
+  # A feed whose nearest weeks are further than this from the reference date
+  # is not used (old copies of discontinued services).
+  max_feed_age_days: 1095
+  # The same service published twice (an operator's own feed and an
+  # aggregator's copy, or a current and a stale copy of one operator). Stops
+  # of different feeds within stop_match_m are one place. Two feeds sharing at
+  # least duplicate_feed_overlap of the smaller one's (place, route name, mode)
+  # combinations are copies: each shared combination is kept from the copy
+  # read nearest the reference date only.
+  stop_match_m: 15
+  duplicate_feed_overlap: 0.2
+  # The service week, in periods (hours local time; `days` is weekday,
+  # saturday or sunday). Each indicator is measured in every period and
+  # averaged, weighted by the hours each period covers in a week (a weekday
+  # period counts five times). 06:00-23:00 on weekdays, 07:00-23:00 at
+  # weekends: 117 hours. Weekday midday (09-15) is also reported alone.
+  periods:
+    weekday_am_peak:   {days: weekday,  hours: [6, 9]}
+    weekday_midday:    {days: weekday,  hours: [9, 15]}
+    weekday_pm_peak:   {days: weekday,  hours: [15, 19]}
+    weekday_evening:   {days: weekday,  hours: [19, 23]}
+    saturday_day:      {days: saturday, hours: [7, 19]}
+    saturday_evening:  {days: saturday, hours: [19, 23]}
+    sunday_day:        {days: sunday,   hours: [7, 19]}
+    sunday_evening:    {days: sunday,   hours: [19, 23]}
+  # "Frequent": a stop with at least this many departures an hour, on average
+  # over the period, towards one next stop, all routes combined (every 15 min).
+  frequent_per_hour: 4
+  # Cities processed at once by src/transit.py (New York needs about 3 GB)
+  workers: 3
+  # Walking: straight-line distance x detour factor, at this speed
+  walk_speed_m_per_min: 80
+  walk_detour: 1.3
+  # Catchments: bus stops serve 400 m, rail and ferry stops 800 m
+  catchment_m: {bus: 400, rail: 800}
+  # Walking between stops to change vehicles
+  transfer_max_m: 400
+  # Transit reach: share of residents this far from the origin (straight
+  # line) reached within reach_minutes. From 3 km, walking alone takes
+  # 49 min, so only transit can qualify.
+  reach_band_km: [3, 15]
+  reach_minutes: 45
+  # Reach is standardised for distance: the share reached is taken in each
+  # ring and the rings are averaged with fixed weights (each ring's share of
+  # band residents pooled over all 2,000 neighbourhoods). Big cities have more
+  # of their band residents far out, so a plain share penalised them.
+  reach_rings_km: [3, 5, 7, 10, 15]
+  # Routing stops at this many minutes (longer trips count as unreachable)
+  reach_cap_min: 90
+
+# ---------------------------------------------------------------------------
+# CENTRAL CITIES AND SUBURBS (src/metro.py, src/location.py, stage 2)
+# A tract is "central" when its population centre lies in a city named in its
+# metro's (CBSA's) title, else "suburb". Of the sampled urban areas in one
+# CBSA, the one with the most central-city residents is the core; any other
+# is "suburban", e.g. McKinney--Frisco, TX in the Dallas metro.
+# ---------------------------------------------------------------------------
+location:
+  # neighbourhood comparisons need this many sampled squares on each side
+  min_points_each_side: 3
+
+# ---------------------------------------------------------------------------
+# STAGE 2: carbon per person
+# ---------------------------------------------------------------------------
+stage2:
+  # Standard errors: HC3 (heteroskedasticity-robust), and clustered by metro
+  # region (CSA where there is one, else CBSA), since urban areas in one
+  # metro share a labour market and a transport system. The figure shows
+  # the clustered intervals.
+  cluster: metro_region
+
+emissions:
+  # Tailpipe CO2 per vehicle-mile, typical US passenger vehicle: "about 400
+  # grams" (EPA, Greenhouse Gas Emissions from a Typical Passenger Vehicle,
+  # checked 29 Nov 2026: epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle)
+  car_g_co2_per_vehicle_mile: 400

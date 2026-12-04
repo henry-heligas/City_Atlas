@@ -1,0 +1,835 @@
+uace,city,id,provider,name,status,url,feed_area
+00766,"Akron, OH",mdb-2071,Akron Metro Regional Transit Authority (METRO),,active,https://files.mobilitydatabase.org/mdb-2071/latest.zip,0.18929774763900437
+00766,"Akron, OH",tld-4466,Miller Transportation,,active,https://files.mobilitydatabase.org/tld-4466/latest.zip,3.7374578566167216
+00766,"Akron, OH",mdb-405,National Park Service,Cuyahoga Valley Scenic Railroad,inactive,https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/national-park-service/618/20180602/gtfs.zip,0.03513964960800429
+00766,"Akron, OH",mdb-2001,Stark Area Regional Transit Authority (SARTA),,active,https://files.mobilitydatabase.org/mdb-2001/latest.zip,0.1658000111359983
+00970,"Albany--Schenectady, NY",mdb-823,Adirondack Trailways ADP,,active,https://files.mobilitydatabase.org/mdb-823/latest.zip,5.674945180745979
+00970,"Albany--Schenectady, NY",mdb-824,Adirondack Trailways NYP,,active,https://files.mobilitydatabase.org/mdb-824/latest.zip,11.740117429457001
+00970,"Albany--Schenectady, NY",mdb-826,Adirondack Trailways Pine Hill Trailways,,inactive,https://files.mobilitydatabase.org/mdb-826/latest.zip,3.5187998214599925
+00970,"Albany--Schenectady, NY",mdb-538,Capital District Transportation Authority (CDTA),,inactive,https://files.mobilitydatabase.org/mdb-538/latest.zip,0.8377510559599983
+00970,"Albany--Schenectady, NY",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+00970,"Albany--Schenectady, NY",mdb-3116,Columbia County Public Transportation,,active,https://files.mobilitydatabase.org/mdb-3116/latest.zip,0.1873545726395529
+00970,"Albany--Schenectady, NY",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+00970,"Albany--Schenectady, NY",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+00970,"Albany--Schenectady, NY",tld-6745,"Propark Mobility, Columbia County Public Transportation",,active,https://files.mobilitydatabase.org/tld-6745/latest.zip,0.23564313953799612
+00970,"Albany--Schenectady, NY",mdb-804,Rensselaer County (Yankee Trails),,active,https://files.mobilitydatabase.org/mdb-804/latest.zip,0.1441803814642895
+00970,"Albany--Schenectady, NY",tld-5877,Schoharie County Transit,,active,https://files.mobilitydatabase.org/tld-5877/latest.zip,0.2814419190000042
+00970,"Albany--Schenectady, NY",mdb-450,Vermont Translines,,active,https://files.mobilitydatabase.org/mdb-450/latest.zip,3.004001502400989
+01171,"Albuquerque, NM",mdb-166,ABQ RIDE,,active,https://files.mobilitydatabase.org/mdb-166/latest.zip,0.06780193992000084
+01171,"Albuquerque, NM",tld-5537,NMDOT Park and Ride,,active,https://files.mobilitydatabase.org/tld-5537/latest.zip,6.602293589750028
+01171,"Albuquerque, NM",tld-1319,North Central Regional Transit District,,active,https://files.mobilitydatabase.org/tld-1319/latest.zip,5.8767210950759825
+01171,"Albuquerque, NM",mdb-582,North Central Regional Transit District (NCRTD),,inactive,https://files.mobilitydatabase.org/mdb-582/latest.zip,5.8767210950759825
+01171,"Albuquerque, NM",mdb-165,Rio Metro Regional Transit District,,inactive,https://files.mobilitydatabase.org/mdb-165/latest.zip,1.396806523200009
+01171,"Albuquerque, NM",mdb-167,Sandia Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-167/latest.zip,0.43032123751199725
+01495,"Allentown--Bethlehem, PA--NJ",mdb-823,Adirondack Trailways ADP,,active,https://files.mobilitydatabase.org/mdb-823/latest.zip,5.674945180745979
+01495,"Allentown--Bethlehem, PA--NJ",mdb-824,Adirondack Trailways NYP,,active,https://files.mobilitydatabase.org/mdb-824/latest.zip,11.740117429457001
+01495,"Allentown--Bethlehem, PA--NJ",mdb-826,Adirondack Trailways Pine Hill Trailways,,inactive,https://files.mobilitydatabase.org/mdb-826/latest.zip,3.5187998214599925
+01495,"Allentown--Bethlehem, PA--NJ",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+01495,"Allentown--Bethlehem, PA--NJ",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+01495,"Allentown--Bethlehem, PA--NJ",ntd-30010,Lehigh and Northampton Transportation Authority (LANTA),,active,https://files.mobilitydatabase.org/ntd-30010/latest.zip,0.2465822698320002
+01495,"Allentown--Bethlehem, PA--NJ",mdb-508,New Jersey Transit (NJ Transit),Bus,active,https://files.mobilitydatabase.org/mdb-508/latest.zip,3.670251496847013
+01495,"Allentown--Bethlehem, PA--NJ",mdb-509,New Jersey Transit (NJ Transit),Rail,active,https://files.mobilitydatabase.org/mdb-509/latest.zip,2.517522656059999
+01495,"Allentown--Bethlehem, PA--NJ",ntd-20169,Trans-Bridge Lines,,active,https://files.mobilitydatabase.org/ntd-20169/latest.zip,0.700336085456005
+03817,"Atlanta, GA",mdb-356,Atlanta Streetcar,,inactive,https://files.mobilitydatabase.org/mdb-356/latest.zip,9.009977232001407e-05
+03817,"Atlanta, GA",mdb-357,Atlantic Regional Commission,Atlantic Station Shuttle (FREE RIDE),inactive,https://files.mobilitydatabase.org/mdb-357/latest.zip,4.075171654379958e-05
+03817,"Atlanta, GA",mdb-358,Cherokee Area Transportation System (CATS),,inactive,https://files.mobilitydatabase.org/mdb-358/latest.zip,0.003424606476834771
+03817,"Atlanta, GA",mdb-3193,CobbLinc,,active,https://files.mobilitydatabase.org/mdb-3193/latest.zip,0.06720624647799871
+03817,"Atlanta, GA",tld-5864,Concho Valley Transit District,,active,https://files.mobilitydatabase.org/tld-5864/latest.zip,40.593625700332126
+03817,"Atlanta, GA",tld-5551,Connect Douglas,,active,https://files.mobilitydatabase.org/tld-5551/latest.zip,0.019819619219506264
+03817,"Atlanta, GA",mdb-370,Emory University Cliff Shuttles,,inactive,https://files.mobilitydatabase.org/mdb-370/latest.zip,0.0007722530818101174
+03817,"Atlanta, GA",tld-478_1,Georgia Tech Stinger Bus,,active,https://files.mobilitydatabase.org/tld-478_1/latest.zip,0.003041772084993931
+03817,"Atlanta, GA",mdb-355,Georgia Tech Trolley & Stinger Shuttles,,inactive,https://files.mobilitydatabase.org/mdb-355/latest.zip,0.002525291816654713
+03817,"Atlanta, GA",mdb-2241,Gwinnett County Transit,,active,https://files.mobilitydatabase.org/mdb-2241/latest.zip,0.09825933935999728
+03817,"Atlanta, GA",mdb-368,Metropolitan Atlanta Rapid Transit Authority (MARTA),,inactive,https://files.mobilitydatabase.org/mdb-368/latest.zip,0.39476843240499876
+03817,"Atlanta, GA",tld-5863,Rochester Institute of Technology,,active,https://files.mobilitydatabase.org/tld-5863/latest.zip,62.79447555915352
+03817,"Atlanta, GA",mdb-2426,Xpress,,inactive,https://files.mobilitydatabase.org/mdb-2426/latest.zip,0.6935447199200069
+04222,"Augusta-Richmond County, GA--SC",ntd-40156,Aiken Senior Life Services,,inactive,https://files.mobilitydatabase.org/ntd-40156/latest.zip,0.03069642946100154
+04222,"Augusta-Richmond County, GA--SC",tld-5780,Augusta Transit,,inactive,https://files.mobilitydatabase.org/tld-5780/latest.zip,0.02230129430855247
+04384,"Austin, TX",mdb-150,Capital Metro,,active,https://files.mobilitydatabase.org/mdb-150/latest.zip,0.2729449337886696
+04681,"Bakersfield, CA",mdb-27,Airport Valet Express,,inactive,https://files.mobilitydatabase.org/mdb-27/latest.zip,0.9357854303450487
+04681,"Bakersfield, CA",mdb-2233,Arvin Transit,,inactive,https://files.mobilitydatabase.org/mdb-2233/latest.zip,0.09288846018600275
+04681,"Bakersfield, CA",mdb-46,Golden Empire Transit District (GET),,active,https://files.mobilitydatabase.org/mdb-46/latest.zip,0.04178360654800015
+04681,"Bakersfield, CA",mdb-47,Kern Transit,,active,https://files.mobilitydatabase.org/mdb-47/latest.zip,2.788356894559806
+04843,"Baltimore, MD",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+04843,"Baltimore, MD",mdb-2285,Annapolis Transit,,active,https://files.mobilitydatabase.org/mdb-2285/latest.zip,0.0033851430882953556
+04843,"Baltimore, MD",ntd-30129,Anne Arundel County,,inactive,https://files.mobilitydatabase.org/ntd-30129/latest.zip,0.08215293736528079
+04843,"Baltimore, MD",mdb-490,BWI Thurgood Marshall Airport (BWI) Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-490/latest.zip,0.00047796480828475813
+04843,"Baltimore, MD",tld-984,Baltimore Water Taxi,,inactive,https://files.mobilitydatabase.org/tld-984/latest.zip,0.0007467848349424348
+04843,"Baltimore, MD",mdb-500,Carroll Transit System,,inactive,https://files.mobilitydatabase.org/mdb-500/latest.zip,0.10161323742756816
+04843,"Baltimore, MD",mdb-493,Charm City Circulator,,inactive,https://files.mobilitydatabase.org/mdb-493/latest.zip,0.003156475167999715
+04843,"Baltimore, MD",mdb-618,Harbor Connector,,inactive,https://files.mobilitydatabase.org/mdb-618/latest.zip,0.0007320533969988129
+04843,"Baltimore, MD",mdb-466,Maryland Transit Administration,Local Bus,active,https://files.mobilitydatabase.org/mdb-466/latest.zip,0.26447652121800397
+04843,"Baltimore, MD",mdb-467,Maryland Transit Administration,Commuter Bus,active,https://files.mobilitydatabase.org/mdb-467/latest.zip,2.054075400393987
+04843,"Baltimore, MD",mdb-468,Maryland Transit Administration,MARC Train,active,https://files.mobilitydatabase.org/mdb-468/latest.zip,1.243641480972002
+04843,"Baltimore, MD",mdb-469,Maryland Transit Administration,Light Rail,active,https://files.mobilitydatabase.org/mdb-469/latest.zip,0.01870911977600065
+04843,"Baltimore, MD",mdb-470,Maryland Transit Administration Metro Subway,Metro SubwayLink,active,https://files.mobilitydatabase.org/mdb-470/latest.zip,0.022163503815840264
+04843,"Baltimore, MD",mdb-488,Montgomery County Department of Transportation (Ride On),,active,https://files.mobilitydatabase.org/mdb-488/latest.zip,0.19629684857300123
+04843,"Baltimore, MD",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+04843,"Baltimore, MD",mdb-477,Prince George's County (The Bus),,active,https://files.mobilitydatabase.org/mdb-477/latest.zip,0.12441197521900431
+04843,"Baltimore, MD",mdb-492,Queen Anne's County Ride,,inactive,https://files.mobilitydatabase.org/mdb-492/latest.zip,0.1383144132819997
+04843,"Baltimore, MD",mdb-499,Rabbit Transit,,inactive,https://files.mobilitydatabase.org/mdb-499/latest.zip,0.6908217205729301
+04843,"Baltimore, MD",mdb-489,Regional Transportation Agency of Central Maryland (RTA),,active,https://files.mobilitydatabase.org/mdb-489/latest.zip,0.21998166230400393
+04843,"Baltimore, MD",mdb-1784,Towson Loop,,active,https://files.mobilitydatabase.org/mdb-1784/latest.zip,0.0019795567943740643
+04843,"Baltimore, MD",mdb-3506,Virginia Breeze,,active,https://files.mobilitydatabase.org/mdb-3506/latest.zip,14.636577491984015
+04843,"Baltimore, MD",mdb-1846,Washington Metropolitan Area Transit Authority (WMATA),Bus,active,https://files.mobilitydatabase.org/mdb-1846/latest.zip,0.2979327200079956
+04843,"Baltimore, MD",mdb-1847,Washington Metropolitan Area Transit Authority (WMATA),Rail,active,https://files.mobilitydatabase.org/mdb-1847/latest.zip,0.2294444823808431
+04843,"Baltimore, MD",tld-223,rabbittransit,,active,https://files.mobilitydatabase.org/tld-223/latest.zip,0.6942749185614767
+05680,"Baton Rouge, LA",mdb-2065,Capital Area Transit System (CATS),,active,https://files.mobilitydatabase.org/mdb-2065/latest.zip,0.048144963020799965
+07786,"Birmingham, AL",mdb-3434,Birmingham Jefferson County Transit Authority (MAX),,active,https://files.mobilitydatabase.org/mdb-3434/latest.zip,0.09694870984000138
+08785,"Boise City, ID",mdb-142,Valley Regional Transit,,active,https://files.mobilitydatabase.org/mdb-142/latest.zip,0.0647765378817025
+08974,"Bonita Springs--Estero, FL",mdb-2259,Collier Area Transit (CAT),,active,https://files.mobilitydatabase.org/mdb-2259/latest.zip,0.23535755587548354
+08974,"Bonita Springs--Estero, FL",mdb-324,LeeTran,,inactive,https://files.mobilitydatabase.org/mdb-324/latest.zip,0.1896934646699996
+09271,"Boston, MA--NH",mdb-440,128 Business Council,,inactive,https://files.mobilitydatabase.org/mdb-440/latest.zip,0.026127148613663057
+09271,"Boston, MA--NH",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+09271,"Boston, MA--NH",mdb-435,Bay State Cruise Company,,active,https://files.mobilitydatabase.org/mdb-435/latest.zip,0.2592157070269984
+09271,"Boston, MA--NH",mdb-2192,Bloom Bus,,inactive,https://files.mobilitydatabase.org/mdb-2192/latest.zip,0.02349232412011006
+09271,"Boston, MA--NH",mdb-2299,Blue Apple Bus Company,,active,https://files.mobilitydatabase.org/mdb-2299/latest.zip,0.0796677262216719
+09271,"Boston, MA--NH",mdb-3033,Boston Express,,active,https://files.mobilitydatabase.org/mdb-3033/latest.zip,0.2756370784895973
+09271,"Boston, MA--NH",ntd-10133,Boston Express Bus,,inactive,https://files.mobilitydatabase.org/ntd-10133/latest.zip,0.306435525542999
+09271,"Boston, MA--NH",mdb-3416,Boston Harbor Island National Recreation Area,Cathleen Stone Island Ferry,inactive,https://files.mobilitydatabase.org/mdb-3416/latest.zip,0.0006371369552400187
+09271,"Boston, MA--NH",mdb-2679,Boston Harbor Islands Ferry,,inactive,https://files.mobilitydatabase.org/mdb-2679/latest.zip,0.013905012949890575
+09271,"Boston, MA--NH",ntd-10004,Brockton Area Transit Authority,,active,https://files.mobilitydatabase.org/ntd-10004/latest.zip,0.10899112832793309
+09271,"Boston, MA--NH",mdb-422,Brockton Area Transit Authority (BAT),,active,https://files.mobilitydatabase.org/mdb-422/latest.zip,0.07246359607485887
+09271,"Boston, MA--NH",mdb-447,Cape Ann Transportation Authority (CATA),,active,https://files.mobilitydatabase.org/mdb-447/latest.zip,0.05078758032426793
+09271,"Boston, MA--NH",mdb-2446,Cape Cod Regional Transit Authority,Flex,inactive,https://files.mobilitydatabase.org/mdb-2446/latest.zip,0.3938065724078042
+09271,"Boston, MA--NH",mdb-645,Cape Cod Regional Transportation Authority (Cape Cod RTA),,active,https://files.mobilitydatabase.org/mdb-645/latest.zip,0.3938065724078042
+09271,"Boston, MA--NH",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+09271,"Boston, MA--NH",mdb-555,DATTCO Motorcoach,,inactive,https://files.mobilitydatabase.org/mdb-555/latest.zip,0.1172365849750069
+09271,"Boston, MA--NH",mdb-418,Greater Attleboro Taunton Regional Transit Authority (GATRA),,inactive,https://files.mobilitydatabase.org/mdb-418/latest.zip,0.44213894840968443
+09271,"Boston, MA--NH",tld-4462,Harvard University,,inactive,https://files.mobilitydatabase.org/tld-4462/latest.zip,0.00020829803858526908
+09271,"Boston, MA--NH",tld-4728,Lexpress,,inactive,https://files.mobilitydatabase.org/tld-4728/latest.zip,0.005288742179999525
+09271,"Boston, MA--NH",mdb-601,Logan Express,,inactive,https://files.mobilitydatabase.org/mdb-601/latest.zip,0.11298675681999965
+09271,"Boston, MA--NH",mdb-444,Lowell Regional Transit Authority (LRTA),,inactive,https://files.mobilitydatabase.org/mdb-444/latest.zip,0.06440674434480051
+09271,"Boston, MA--NH",mdb-3432,Manchester Transit Authority,,active,https://files.mobilitydatabase.org/mdb-3432/latest.zip,0.14832468084790676
+09271,"Boston, MA--NH",mdb-437,Massachusetts Bay Transportation Authority (MBTA),,active,https://files.mobilitydatabase.org/mdb-437/latest.zip,1.9126028335100067
+09271,"Boston, MA--NH",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+09271,"Boston, MA--NH",mdb-441,Massport,,active,https://files.mobilitydatabase.org/mdb-441/latest.zip,0.15404719925400198
+09271,"Boston, MA--NH",mdb-445,Merrimack Valley Regional Transit Authority (MVRTA),,active,https://files.mobilitydatabase.org/mdb-445/latest.zip,0.11042078344000224
+09271,"Boston, MA--NH",mdb-439,MetroWest Regional Transit Authority (MWRTA),,active,https://files.mobilitydatabase.org/mdb-439/latest.zip,0.13714764302182203
+09271,"Boston, MA--NH",mdb-442,Middlesex 3 TMA,,active,https://files.mobilitydatabase.org/mdb-442/latest.zip,0.03677695166326241
+09271,"Boston, MA--NH",mdb-433,Montachusett Regional Transit Authority (MART),,active,https://files.mobilitydatabase.org/mdb-433/latest.zip,0.44029471822405875
+09271,"Boston, MA--NH",tld-6674,National Park Service,Boston Light Tour,inactive,https://files.mobilitydatabase.org/tld-6674/latest.zip,0.002427101937000094
+09271,"Boston, MA--NH",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+09271,"Boston, MA--NH",mdb-556,Plymouth & Brockton Street Railway Co,,active,https://files.mobilitydatabase.org/mdb-556/latest.zip,0.6545021242607199
+09271,"Boston, MA--NH",mdb-624,Rhode Island Public Transit Authority,,active,https://files.mobilitydatabase.org/mdb-624/latest.zip,0.4356078436320013
+09271,"Boston, MA--NH",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+09271,"Boston, MA--NH",mdb-421,Southeastern Regional Transit Authority (SRTA),,active,https://files.mobilitydatabase.org/mdb-421/latest.zip,0.0922601815919991
+09271,"Boston, MA--NH",mdb-443,Yankee Line,,active,https://files.mobilitydatabase.org/mdb-443/latest.zip,0.04301364077999885
+09536,"Bradenton--Sarasota--Venice, FL",tld-351_1,Breeze Transit,,inactive,https://files.mobilitydatabase.org/tld-351_1/latest.zip,0.005778245213793331
+09536,"Bradenton--Sarasota--Venice, FL",mdb-2258,Manatee County Area Transit,,active,https://files.mobilitydatabase.org/mdb-2258/latest.zip,0.155688758594996
+10162,"Bridgeport--Stamford, CT--NY",tld-5781,Adirondack Trailways,,active,https://files.mobilitydatabase.org/tld-5781/latest.zip,30.16089049667403
+10162,"Bridgeport--Stamford, CT--NY",mdb-826,Adirondack Trailways Pine Hill Trailways,,inactive,https://files.mobilitydatabase.org/mdb-826/latest.zip,3.5187998214599925
+10162,"Bridgeport--Stamford, CT--NY",ntd-20177,"Adirondack Trailways, New York Trailways, Pine Hill Trailways, Burlington Trailways",,active,https://files.mobilitydatabase.org/ntd-20177/latest.zip,30.160889001350032
+10162,"Bridgeport--Stamford, CT--NY",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+10162,"Bridgeport--Stamford, CT--NY",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+10162,"Bridgeport--Stamford, CT--NY",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+10162,"Bridgeport--Stamford, CT--NY",mdb-530,Greater Bridgeport Transit,,active,https://files.mobilitydatabase.org/mdb-530/latest.zip,0.07748481451200119
+10162,"Bridgeport--Stamford, CT--NY",tld-4385,Housatonic Area Regional Transit,,active,https://files.mobilitydatabase.org/tld-4385/latest.zip,0.14851827707124127
+10162,"Bridgeport--Stamford, CT--NY",mdb-910,Leprechaun Lines,,active,https://files.mobilitydatabase.org/mdb-910/latest.zip,0.1482479640509996
+10162,"Bridgeport--Stamford, CT--NY",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+10162,"Bridgeport--Stamford, CT--NY",mdb-524,Metro-North Railroad,,active,https://files.mobilitydatabase.org/mdb-524/latest.zip,1.1283800944440068
+10162,"Bridgeport--Stamford, CT--NY",mdb-507,Metropolitan Transit Authority (MTA),Long Island Rail Road,active,https://files.mobilitydatabase.org/mdb-507/latest.zip,1.0392862439980388
+10162,"Bridgeport--Stamford, CT--NY",ntd-10107,Milford Transit District,,active,https://files.mobilitydatabase.org/ntd-10107/latest.zip,0.006476467183999414
+10162,"Bridgeport--Stamford, CT--NY",mdb-2242,Norwalk Transit System (NTS),,active,https://files.mobilitydatabase.org/mdb-2242/latest.zip,0.12884371395199798
+10162,"Bridgeport--Stamford, CT--NY",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+10162,"Bridgeport--Stamford, CT--NY",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+10162,"Bridgeport--Stamford, CT--NY",mdb-550,Shore Line East,,inactive,https://files.mobilitydatabase.org/mdb-550/latest.zip,1.132452729125542
+10162,"Bridgeport--Stamford, CT--NY",mdb-3115,Suffolk County Transit,,active,https://files.mobilitydatabase.org/mdb-3115/latest.zip,0.7091821980239913
+10162,"Bridgeport--Stamford, CT--NY",mdb-2353,Westchester County Bee-Line System (WCDOT),,inactive,https://files.mobilitydatabase.org/mdb-2353/latest.zip,0.22416500754900465
+11350,"Buffalo, NY",tld-5781,Adirondack Trailways,,active,https://files.mobilitydatabase.org/tld-5781/latest.zip,30.16089049667403
+11350,"Buffalo, NY",mdb-824,Adirondack Trailways NYP,,active,https://files.mobilitydatabase.org/mdb-824/latest.zip,11.740117429457001
+11350,"Buffalo, NY",ntd-20177,"Adirondack Trailways, New York Trailways, Pine Hill Trailways, Burlington Trailways",,active,https://files.mobilitydatabase.org/ntd-20177/latest.zip,30.160889001350032
+11350,"Buffalo, NY",tld-5791,Connect Niagara,,active,https://files.mobilitydatabase.org/tld-5791/latest.zip,0.18368119601000163
+11350,"Buffalo, NY",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+11350,"Buffalo, NY",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+11350,"Buffalo, NY",mdb-825,New York Trailways,,inactive,https://files.mobilitydatabase.org/mdb-825/latest.zip,11.754617828030028
+11350,"Buffalo, NY",tld-401,Niagara Frontier Transportation Authority,,active,https://files.mobilitydatabase.org/tld-401/latest.zip,0.3055738884000079
+11350,"Buffalo, NY",tld-6748,Niagara Frontier Transportation Authority,,active,https://files.mobilitydatabase.org/tld-6748/latest.zip,0.0045794231999994085
+13510,"Cape Coral, FL",mdb-324,LeeTran,,inactive,https://files.mobilitydatabase.org/mdb-324/latest.zip,0.1896934646699996
+15508,"Charleston, SC",mdb-352,Charleston Area Regional Transportation Authority (CARTA),,active,https://files.mobilitydatabase.org/mdb-352/latest.zip,1.12330164444184
+15508,"Charleston, SC",tld-6906,Fort Sumter and Fort Moultrie National Historical Park,FOSU Ferry Service,active,https://files.mobilitydatabase.org/tld-6906/latest.zip,0.0018418739999997167
+15508,"Charleston, SC",ntd-40206,TriCounty Link,,active,https://files.mobilitydatabase.org/ntd-40206/latest.zip,1.12330164444184
+15670,"Charlotte, NC--SC",mdb-2265,Charlotte Area Transit System (CATS),,active,https://files.mobilitydatabase.org/mdb-2265/latest.zip,0.24511553494199836
+15670,"Charlotte, NC--SC",tld-7827,Cleveland Urban Area Transit System,,active,https://files.mobilitydatabase.org/tld-7827/latest.zip,7.650790296951119
+15670,"Charlotte, NC--SC",mdb-2244,Concord Kannapolis Area Transit (Rider Transit),,active,https://files.mobilitydatabase.org/mdb-2244/latest.zip,0.03753981554804624
+16264,"Chicago, IL--IN",mdb-389,Chicago Transit Authority (CTA),,active,https://files.mobilitydatabase.org/mdb-389/latest.zip,0.1623794736178043
+16264,"Chicago, IL--IN",mdb-306,Chicago Water Taxi,,active,https://files.mobilitydatabase.org/mdb-306/latest.zip,0.0016151771787699157
+16264,"Chicago, IL--IN",mdb-308,DeKalb Public Transit,,active,https://files.mobilitydatabase.org/mdb-308/latest.zip,0.0328236385993397
+16264,"Chicago, IL--IN",tld-4129,Gary Public Transportation Corporation,,active,https://files.mobilitydatabase.org/tld-4129/latest.zip,0.07698888326099904
+16264,"Chicago, IL--IN",mdb-384,"Indian Trails, Detroit Ann Arbor Express",,inactive,https://files.mobilitydatabase.org/mdb-384/latest.zip,49.93771337669254
+16264,"Chicago, IL--IN",mdb-2854,Metra,,active,https://files.mobilitydatabase.org/mdb-2854/latest.zip,1.248900668499998
+16264,"Chicago, IL--IN",mdb-2347,Pace Bus,,active,https://files.mobilitydatabase.org/mdb-2347/latest.zip,1.1570200720780757
+16264,"Chicago, IL--IN",mdb-2256,Portage Area Regional Transportation Authority (PARTA),,active,https://files.mobilitydatabase.org/mdb-2256/latest.zip,158.74839985994507
+16264,"Chicago, IL--IN",mdb-585,South Shore Line,,active,https://files.mobilitydatabase.org/mdb-585/latest.zip,0.47281465649250154
+16264,"Chicago, IL--IN",tld-4472,University of Chicago,,active,https://files.mobilitydatabase.org/tld-4472/latest.zip,0.006572181069130148
+16264,"Chicago, IL--IN",mdb-620,Valparaiso Transit,,active,https://files.mobilitydatabase.org/mdb-620/latest.zip,0.2680590242047338
+16885,"Cincinnati, OH--KY",mdb-240,Butler County Regional Transit Authority,,inactive,https://files.mobilitydatabase.org/mdb-240/latest.zip,0.11645735864559743
+16885,"Cincinnati, OH--KY",mdb-307,Cincinnati Metro,,active,https://files.mobilitydatabase.org/mdb-307/latest.zip,0.15605670518400033
+16885,"Cincinnati, OH--KY",mdb-2068,Transit Authority of Northern Kentucky (TANK),,active,https://files.mobilitydatabase.org/mdb-2068/latest.zip,0.04763331710999961
+17668,"Cleveland, OH",mdb-2071,Akron Metro Regional Transit Authority (METRO),,active,https://files.mobilitydatabase.org/mdb-2071/latest.zip,0.18929774763900437
+17668,"Cleveland, OH",mdb-406,Greater Cleveland Regional Transit Authority,,active,https://files.mobilitydatabase.org/mdb-406/latest.zip,0.18743810494200033
+17668,"Cleveland, OH",mdb-410,Laketran,,active,https://files.mobilitydatabase.org/mdb-410/latest.zip,0.23779736370736015
+17668,"Cleveland, OH",tld-7039,Lorain County Transit,,active,https://files.mobilitydatabase.org/tld-7039/latest.zip,0.013642407375599342
+17668,"Cleveland, OH",tld-4466,Miller Transportation,,active,https://files.mobilitydatabase.org/tld-4466/latest.zip,3.7374578566167216
+17668,"Cleveland, OH",mdb-405,National Park Service,Cuyahoga Valley Scenic Railroad,inactive,https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/national-park-service/618/20180602/gtfs.zip,0.03513964960800429
+17668,"Cleveland, OH",tld-5863,Rochester Institute of Technology,,active,https://files.mobilitydatabase.org/tld-5863/latest.zip,62.79447555915352
+18856,"Colorado Springs, CO",mdb-2616,Blue Sky Limo LLC,,active,https://files.mobilitydatabase.org/mdb-2616/latest.zip,7.991691282120013
+18856,"Colorado Springs, CO",mdb-309,City of Fountain Transit,,active,https://files.mobilitydatabase.org/mdb-309/latest.zip,0.010944881790250405
+18856,"Colorado Springs, CO",mdb-317,Cripple Creek Transportation,,active,https://files.mobilitydatabase.org/mdb-317/latest.zip,0.13308523787883936
+18856,"Colorado Springs, CO",mdb-2042,Cripple Creek Transportation,Flex v2 included,active,https://files.mobilitydatabase.org/mdb-2042/latest.zip,0.13308523787883936
+18856,"Colorado Springs, CO",mdb-2043,Discover Goodwill,Flex v2 included,active,https://files.mobilitydatabase.org/mdb-2043/latest.zip,0.002300933997974283
+18856,"Colorado Springs, CO",mdb-455,Envida,,active,https://files.mobilitydatabase.org/mdb-455/latest.zip,0.2144010031679964
+18856,"Colorado Springs, CO",mdb-2044,Envida,Flex v2 included,active,https://files.mobilitydatabase.org/mdb-2044/latest.zip,0.2144010031679964
+18856,"Colorado Springs, CO",mdb-879,Garden of the Gods,,inactive,https://files.mobilitydatabase.org/mdb-879/latest.zip,4.204120918406164e-05
+18856,"Colorado Springs, CO",mdb-168,Groome Transportation - Colorado Springs Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-168/latest.zip,0.19962012060597947
+18856,"Colorado Springs, CO",mdb-2169,Kiowa County Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2169/latest.zip,2.920200893999998
+18856,"Colorado Springs, CO",mdb-2292,Mountain Metro Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2292/latest.zip,0.0
+18856,"Colorado Springs, CO",mdb-2356,Mountain Metropolitan Transit,,inactive,https://files.mobilitydatabase.org/mdb-2356/latest.zip,0.06569923080000345
+18856,"Colorado Springs, CO",mdb-178,Regional Transportation District (RTD),,active,https://files.mobilitydatabase.org/mdb-178/latest.zip,6.8343027766249795
+18856,"Colorado Springs, CO",mdb-2280,Regional Transportation District (RTD),Bustang,active,https://files.mobilitydatabase.org/mdb-2280/latest.zip,6.579047433499983
+18856,"Colorado Springs, CO",mdb-2182,Silver Key Senior Services,Flex,active,https://files.mobilitydatabase.org/mdb-2182/latest.zip,0.0
+18856,"Colorado Springs, CO",mdb-2188,Upper Arkansas Area Council of Governments,Flex,active,https://files.mobilitydatabase.org/mdb-2188/latest.zip,0.5988002464756492
+18964,"Columbia, SC",mdb-2209,The Comet,,active,https://files.mobilitydatabase.org/mdb-2209/latest.zip,0.2678329959679994
+19234,"Columbus, OH",mdb-404,Central Ohio Transit Authority (COTA),,active,https://files.mobilitydatabase.org/mdb-404/latest.zip,0.12878924230199978
+19234,"Columbus, OH",tld-4466,Miller Transportation,,active,https://files.mobilitydatabase.org/tld-4466/latest.zip,3.7374578566167216
+19504,"Concord--Walnut Creek, CA",mdb-2455,Alameda-Contra Costa Transit District (AC Transit),,active,https://files.mobilitydatabase.org/mdb-2455/latest.zip,0.3236337753849967
+19504,"Concord--Walnut Creek, CA",mdb-2684,Altamont Corridor Express,,active,https://files.mobilitydatabase.org/mdb-2684/latest.zip,0.4655422847399924
+19504,"Concord--Walnut Creek, CA",mdb-53,Bay Area Rapid Transit (BART),,active,https://files.mobilitydatabase.org/mdb-53/latest.zip,0.44839094256725837
+19504,"Concord--Walnut Creek, CA",mdb-54,Caltrain,,active,https://files.mobilitydatabase.org/mdb-54/latest.zip,0.6538805081396093
+19504,"Concord--Walnut Creek, CA",mdb-74,Capitol Corridor Joint Powers Authority (Capitol Corridor),,active,https://files.mobilitydatabase.org/mdb-74/latest.zip,2.5797913507620183
+19504,"Concord--Walnut Creek, CA",mdb-2421,County Connection (CCCTA),,active,https://files.mobilitydatabase.org/mdb-2421/latest.zip,0.14995106425599772
+19504,"Concord--Walnut Creek, CA",mdb-76,Fairfield and Suisun Transit (FAST Transit),,inactive,https://files.mobilitydatabase.org/mdb-76/latest.zip,0.5578341221815077
+19504,"Concord--Walnut Creek, CA",mdb-64,Livermore Amador Valley Transit Authority,,inactive,https://files.mobilitydatabase.org/mdb-64/latest.zip,0.10922929312000064
+19504,"Concord--Walnut Creek, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+19504,"Concord--Walnut Creek, CA",mdb-55,Modesto Area Express,,inactive,https://files.mobilitydatabase.org/mdb-55/latest.zip,0.7398381597360045
+19504,"Concord--Walnut Creek, CA",mdb-81,Rio Vista Delta Breeze,,inactive,https://files.mobilitydatabase.org/mdb-81/latest.zip,0.12504906087930878
+19504,"Concord--Walnut Creek, CA",mdb-886,San Joaquin Regional Transit District (RTD),,active,https://files.mobilitydatabase.org/mdb-886/latest.zip,0.7922433841403504
+19504,"Concord--Walnut Creek, CA",mdb-80,SolTrans,,active,https://files.mobilitydatabase.org/mdb-80/latest.zip,0.36473558138999984
+19504,"Concord--Walnut Creek, CA",mdb-66,Sonoma County Airport Express,,inactive,https://files.mobilitydatabase.org/mdb-66/latest.zip,0.5306139711946928
+19504,"Concord--Walnut Creek, CA",mdb-2273,Stanislaus Regional Transit (StaRT),,active,https://files.mobilitydatabase.org/mdb-2273/latest.zip,0.7391689921820016
+19504,"Concord--Walnut Creek, CA",mdb-2186,Stanislaus Regional Transit Authority,Flex,inactive,https://files.mobilitydatabase.org/mdb-2186/latest.zip,0.8683888146985892
+19504,"Concord--Walnut Creek, CA",mdb-1332,Stanislaus Regional Transit Authority (StanRTA),,inactive,https://files.mobilitydatabase.org/mdb-1332/latest.zip,0.7398381597360045
+19504,"Concord--Walnut Creek, CA",mdb-1974,Tri Delta Transit,,active,https://files.mobilitydatabase.org/mdb-1974/latest.zip,0.053923949749998534
+19504,"Concord--Walnut Creek, CA",ntd-90162,Tri Delta Transit,,active,https://files.mobilitydatabase.org/ntd-90162/latest.zip,0.053923949749998534
+19504,"Concord--Walnut Creek, CA",mdb-1288,VINE Transit,,active,https://files.mobilitydatabase.org/mdb-1288/latest.zip,0.3542269048135976
+19504,"Concord--Walnut Creek, CA",mdb-78,WestCAT,,active,https://files.mobilitydatabase.org/mdb-78/latest.zip,0.07543226731296777
+22042,"Dallas--Fort Worth--Arlington, TX",ntd-60113,City of Cleburne,,inactive,https://files.mobilitydatabase.org/ntd-60113/latest.zip,0.035831070960000135
+22042,"Dallas--Fort Worth--Arlington, TX",tld-5864,Concho Valley Transit District,,active,https://files.mobilitydatabase.org/tld-5864/latest.zip,40.593625700332126
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-152,Dallas Area Rapid Transit (DART),,active,https://files.mobilitydatabase.org/mdb-152/latest.zip,0.4015214713090035
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-3218,Dallas Host Committee,,inactive,https://files.mobilitydatabase.org/mdb-3218/latest.zip,0.0022964022509994854
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-151,Denton County Transportation Authority (DCTA),,inactive,https://files.mobilitydatabase.org/mdb-151/latest.zip,0.13007849703018906
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-885,Fort Worth Transit Authority,,active,https://files.mobilitydatabase.org/mdb-885/latest.zip,0.17419017016800226
+22042,"Dallas--Fort Worth--Arlington, TX",ntd-60133,McKinney Avenue Transit Authority,,active,https://files.mobilitydatabase.org/ntd-60133/latest.zip,0.00023828495180993275
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-153,STAR Transit,,active,https://files.mobilitydatabase.org/mdb-153/latest.zip,0.13991726011232403
+22042,"Dallas--Fort Worth--Arlington, TX",mdb-2890,Trinity Metro,,active,https://files.mobilitydatabase.org/mdb-2890/latest.zip,0.17419017016800226
+22528,"Dayton, OH",mdb-240,Butler County Regional Transit Authority,,inactive,https://files.mobilitydatabase.org/mdb-240/latest.zip,0.11645735864559743
+22528,"Dayton, OH",mdb-403,Greater Dayton Regional Transit Authority (Greater Dayton RTA),,active,https://files.mobilitydatabase.org/mdb-403/latest.zip,0.08763187935000082
+23500,"Denton--Lewisville, TX",mdb-152,Dallas Area Rapid Transit (DART),,active,https://files.mobilitydatabase.org/mdb-152/latest.zip,0.4015214713090035
+23500,"Denton--Lewisville, TX",mdb-151,Denton County Transportation Authority (DCTA),,inactive,https://files.mobilitydatabase.org/mdb-151/latest.zip,0.13007849703018906
+23527,"Denver--Aurora, CO",mdb-2616,Blue Sky Limo LLC,,active,https://files.mobilitydatabase.org/mdb-2616/latest.zip,7.991691282120013
+23527,"Denver--Aurora, CO",mdb-2191,Boulder County,,inactive,https://files.mobilitydatabase.org/mdb-2191/latest.zip,0.6445712187791858
+23527,"Denver--Aurora, CO",mdb-2330,Bustang Outrider,,active,https://files.mobilitydatabase.org/mdb-2330/latest.zip,20.522083256731378
+23527,"Denver--Aurora, CO",mdb-172,Colorado Mountain Express,,active,https://files.mobilitydatabase.org/mdb-172/latest.zip,1.7557828967697973
+23527,"Denver--Aurora, CO",mdb-2413,Colorado School Of Mines,,active,https://files.mobilitydatabase.org/mdb-2413/latest.zip,0.0013155463034998827
+23527,"Denver--Aurora, CO",mdb-2165,Continuum,Flex,inactive,https://files.mobilitydatabase.org/mdb-2165/latest.zip,0.0
+23527,"Denver--Aurora, CO",mdb-1195,Easy Ride Transportation,,active,https://files.mobilitydatabase.org/mdb-1195/latest.zip,0.0
+23527,"Denver--Aurora, CO",mdb-614,Groome Transportation (Greenride),,inactive,https://files.mobilitydatabase.org/mdb-614/latest.zip,1.4685456742500052
+23527,"Denver--Aurora, CO",mdb-168,Groome Transportation - Colorado Springs Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-168/latest.zip,0.19962012060597947
+23527,"Denver--Aurora, CO",mdb-607,Home James,,active,https://files.mobilitydatabase.org/mdb-607/latest.zip,0.5186453644149934
+23527,"Denver--Aurora, CO",mdb-2316,Kimball County Transit Service,,inactive,https://files.mobilitydatabase.org/mdb-2316/latest.zip,5.392377379637671
+23527,"Denver--Aurora, CO",mdb-2169,Kiowa County Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2169/latest.zip,2.920200893999998
+23527,"Denver--Aurora, CO",mdb-2171,Lakewood Rides,Flex,active,https://files.mobilitydatabase.org/mdb-2171/latest.zip,0.0
+23527,"Denver--Aurora, CO",mdb-2175,Omnibus,Flex,active,https://files.mobilitydatabase.org/mdb-2175/latest.zip,0.0
+23527,"Denver--Aurora, CO",mdb-2054,Regional Transportation District,Flex v2 included,active,https://files.mobilitydatabase.org/mdb-2054/latest.zip,0.6856684082639968
+23527,"Denver--Aurora, CO",mdb-178,Regional Transportation District (RTD),,active,https://files.mobilitydatabase.org/mdb-178/latest.zip,6.8343027766249795
+23527,"Denver--Aurora, CO",mdb-2280,Regional Transportation District (RTD),Bustang,active,https://files.mobilitydatabase.org/mdb-2280/latest.zip,6.579047433499983
+23527,"Denver--Aurora, CO",mdb-2395,Via Mobility,,active,https://files.mobilitydatabase.org/mdb-2395/latest.zip,0.29339929444616986
+23743,"Des Moines, IA",mdb-193,Des Moines Area Regional Transit Authority (DART),,active,https://files.mobilitydatabase.org/mdb-193/latest.zip,0.06741747840799972
+23824,"Detroit, MI",tld-7035,Blue Water Area Transit,,active,https://files.mobilitydatabase.org/tld-7035/latest.zip,0.17936557428538996
+23824,"Detroit, MI",mdb-464,Detroit Department of Transportation (DDOT),,active,https://files.mobilitydatabase.org/mdb-464/latest.zip,0.08930938660799985
+23824,"Detroit, MI",mdb-2281,Detroit People Mover,,active,https://files.mobilitydatabase.org/mdb-2281/latest.zip,0.00013550783999997825
+23824,"Detroit, MI",mdb-2216,Froggy Transportation,,active,https://files.mobilitydatabase.org/mdb-2216/latest.zip,0.15378767650000189
+23824,"Detroit, MI",mdb-384,"Indian Trails, Detroit Ann Arbor Express",,inactive,https://files.mobilitydatabase.org/mdb-384/latest.zip,49.93771337669254
+23824,"Detroit, MI",mdb-2287,Mass Transportation Authority Flint,,active,https://files.mobilitydatabase.org/mdb-2287/latest.zip,0.42879728547499757
+23824,"Detroit, MI",mdb-413,Michigan Flyer,,inactive,https://files.mobilitydatabase.org/mdb-413/latest.zip,0.7537843996186434
+23824,"Detroit, MI",mdb-802,Qline Detroit,,inactive,https://files.mobilitydatabase.org/mdb-802/latest.zip,0.0011425130860160493
+23824,"Detroit, MI",tld-5863,Rochester Institute of Technology,,active,https://files.mobilitydatabase.org/tld-5863/latest.zip,62.79447555915352
+23824,"Detroit, MI",mdb-414,Suburban Mobility Authority for Regional Transit (SMART),,active,https://files.mobilitydatabase.org/mdb-414/latest.zip,0.4450596123999997
+27253,"El Paso, TX--NM",mdb-3419,El Paso Transportation Authority,,active,https://files.mobilitydatabase.org/mdb-3419/latest.zip,0.28561859648599885
+27253,"El Paso, TX--NM",tld-5537,NMDOT Park and Ride,,active,https://files.mobilitydatabase.org/tld-5537/latest.zip,6.602293589750028
+27253,"El Paso, TX--NM",mdb-148,Sun Metro,,inactive,https://files.mobilitydatabase.org/mdb-148/latest.zip,0.12098745933299988
+31843,"Fresno, CA",mdb-2894,Clovis Transit,,active,https://files.mobilitydatabase.org/mdb-2894/latest.zip,0.011911027391451086
+31843,"Fresno, CA",mdb-90,Fresno Area Express (FAX),,inactive,https://files.mobilitydatabase.org/mdb-90/latest.zip,0.04779522175999864
+31843,"Fresno, CA",mdb-85,Fresno County Rural Transit Agency (FCRTA),,active,https://files.mobilitydatabase.org/mdb-85/latest.zip,0.8447432143149948
+31843,"Fresno, CA",mdb-2204,Kings Area Rural Transit,,active,https://files.mobilitydatabase.org/mdb-2204/latest.zip,0.6595656590880029
+31843,"Fresno, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+31843,"Fresno, CA",mdb-572,Madera County Transit,,active,https://files.mobilitydatabase.org/mdb-572/latest.zip,0.37892350207762787
+31843,"Fresno, CA",ntd-90091,Visalia Transit,,active,https://files.mobilitydatabase.org/ntd-90091/latest.zip,0.3926696587930022
+31843,"Fresno, CA",mdb-2394,Yosemite Area Regional Transportation System (YARTS),,active,https://files.mobilitydatabase.org/mdb-2394/latest.zip,1.9303068175160039
+34300,"Grand Rapids, MI",mdb-400,The Rapid,,active,https://files.mobilitydatabase.org/mdb-400/latest.zip,0.36751680670002673
+37081,"Harrisburg, PA",tld-4298,Capital Area Transit,,active,https://files.mobilitydatabase.org/tld-4298/latest.zip,0.4576241827861279
+37081,"Harrisburg, PA",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+37081,"Harrisburg, PA",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+37081,"Harrisburg, PA",tld-5531,Lebanon Transit,,active,https://files.mobilitydatabase.org/tld-5531/latest.zip,0.25565178143999584
+37081,"Harrisburg, PA",mdb-499,Rabbit Transit,,inactive,https://files.mobilitydatabase.org/mdb-499/latest.zip,0.6908217205729301
+37081,"Harrisburg, PA",tld-223,rabbittransit,,active,https://files.mobilitydatabase.org/tld-223/latest.zip,0.6942749185614767
+37243,"Hartford, CT",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+37243,"Hartford, CT",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+37243,"Hartford, CT",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+37243,"Hartford, CT",mdb-2840,Connecticut Transit,Hartford Line - Rail,active,https://files.mobilitydatabase.org/mdb-2840/latest.zip,0.26813050719499965
+37243,"Hartford, CT",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+37243,"Hartford, CT",mdb-524,Metro-North Railroad,,active,https://files.mobilitydatabase.org/mdb-524/latest.zip,1.1283800944440068
+37243,"Hartford, CT",mdb-551,Middletown Area Transit (MAT),,active,https://files.mobilitydatabase.org/mdb-551/latest.zip,0.24528735029546955
+37243,"Hartford, CT",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+37243,"Hartford, CT",mdb-2416,Pioneer Valley Transit Authority (PVTA),,active,https://files.mobilitydatabase.org/mdb-2416/latest.zip,0.842845238851004
+37243,"Hartford, CT",tld-5750,River Valley Transit,,active,https://files.mobilitydatabase.org/tld-5750/latest.zip,0.24528735029546955
+37243,"Hartford, CT",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+39889,"Honolulu, HI",mdb-2350,TheBus,,active,https://files.mobilitydatabase.org/mdb-2350/latest.zip,0.25322266834200247
+40429,"Houston, TX",mdb-625,Connect Transit,,inactive,https://files.mobilitydatabase.org/mdb-625/latest.zip,0.32560635030746155
+40429,"Houston, TX",ntd-60103,"Fort Bend County, Texas",,active,https://files.mobilitydatabase.org/ntd-60103/latest.zip,0.09667831151799909
+40429,"Houston, TX",mdb-2060,METRO Houston,,active,https://files.mobilitydatabase.org/mdb-2060/latest.zip,0.41857487218800504
+41212,"Indianapolis, IN",ntd-50209,"Central Indiana Regional Transportation Authority, Access Johnson County",,active,https://files.mobilitydatabase.org/ntd-50209/latest.zip,0.19430641472200214
+41212,"Indianapolis, IN",mdb-1237,IndyGo,,inactive,https://files.mobilitydatabase.org/mdb-1237/latest.zip,0.10652601037500042
+41212,"Indianapolis, IN",ntd-50050,IndyGo Public Transportation,,inactive,https://files.mobilitydatabase.org/ntd-50050/latest.zip,0.10771291425000105
+42346,"Jacksonville, FL",ntd-41170,Baker Council on Aging,,inactive,https://files.mobilitydatabase.org/ntd-41170/latest.zip,0.17369990369500318
+42346,"Jacksonville, FL",tld-764,Jacksonville Transportation Authority,,active,https://files.mobilitydatabase.org/tld-764/latest.zip,0.9642233033799885
+42346,"Jacksonville, FL",ntd-40920,Ride Solution,,inactive,https://files.mobilitydatabase.org/ntd-40920/latest.zip,0.944898627120009
+42346,"Jacksonville, FL",mdb-350,Sunshine Bus Company,,inactive,https://files.mobilitydatabase.org/mdb-350/latest.zip,0.1913674629694446
+43912,"Kansas City, MO--KS",ntd-70046,City of Independence,,inactive,https://files.mobilitydatabase.org/ntd-70046/latest.zip,0.011722711352999366
+43912,"Kansas City, MO--KS",mdb-2303,Johnson County Transit,,active,https://files.mobilitydatabase.org/mdb-2303/latest.zip,0.15964838366738476
+43912,"Kansas City, MO--KS",mdb-3519,Kansas City Area Transportation Authority (KCATA),,active,https://files.mobilitydatabase.org/mdb-3519/latest.zip,0.18466162680899495
+45451,"Kissimmee--St. Cloud, FL",mdb-1126,Brightline Trains LLC,,active,https://files.mobilitydatabase.org/mdb-1126/latest.zip,3.295610209800019
+45451,"Kissimmee--St. Cloud, FL",mdb-347,Central Florida Regional Transit Authority (LYNX),,active,https://files.mobilitydatabase.org/mdb-347/latest.zip,0.2981844902870022
+45451,"Kissimmee--St. Cloud, FL",mdb-626,Florida Department of Transportation (SunRail),,active,https://files.mobilitydatabase.org/mdb-626/latest.zip,0.1413509265960077
+45451,"Kissimmee--St. Cloud, FL",mdb-1143,I-RIDE Trolley (I-RIDE),,active,https://files.mobilitydatabase.org/mdb-1143/latest.zip,0.003894928179131857
+45451,"Kissimmee--St. Cloud, FL",tld-5899,Lakeland Area Mass Transit District,,active,https://files.mobilitydatabase.org/tld-5899/latest.zip,0.15102496915999905
+45640,"Knoxville, TN",mdb-3512,Knoxville Area Transit (KAT),,active,https://files.mobilitydatabase.org/mdb-3512/latest.zip,0.03661737292800069
+47995,"Las Vegas--Henderson--Paradise, NV",mdb-565,City of Las Vegas,,inactive,https://files.mobilitydatabase.org/mdb-565/latest.zip,0.0004401975175940003
+47995,"Las Vegas--Henderson--Paradise, NV",mdb-2351,Regional Transportation Commission of Southern Nevada (RTC),,active,https://files.mobilitydatabase.org/mdb-2351/latest.zip,0.17890337041500123
+50392,"Little Rock, AR",mdb-2264,Rock Region Metro,,inactive,https://files.mobilitydatabase.org/mdb-2264/latest.zip,0.04413844374839882
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-27,Airport Valet Express,,inactive,https://files.mobilitydatabase.org/mdb-27/latest.zip,0.9357854303450487
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-211,Alhambra Community Transit,,inactive,https://files.mobilitydatabase.org/mdb-211/latest.zip,0.0022104056604575037
+51445,"Los Angeles--Long Beach--Anaheim, CA",ntd-90247,Alhambra Community Transit,,inactive,https://files.mobilitydatabase.org/ntd-90247/latest.zip,0.0022104056604575037
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-214,Antelope Valley Transit Authority (AVTA),,inactive,https://files.mobilitydatabase.org/mdb-214/latest.zip,0.5227300715012992
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2243,Arcadia Transit,,active,https://files.mobilitydatabase.org/mdb-2243/latest.zip,0.0021029706459295004
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4763,Artesia Transit,,inactive,https://files.mobilitydatabase.org/tld-4763/latest.zip,0.0003946512111720228
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2247,Baldwin Park Transit,,active,https://files.mobilitydatabase.org/mdb-2247/latest.zip,0.002236916905846733
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-1999,Beach Cities Transit,,active,https://files.mobilitydatabase.org/mdb-1999/latest.zip,0.008846986155000642
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-228,Bell Gardens Trolley,,inactive,https://files.mobilitydatabase.org/mdb-228/latest.zip,0.0006356685328746593
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3095,Bellflower Bus,,inactive,https://files.mobilitydatabase.org/mdb-3095/latest.zip,0.0014933320200000483
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-37,Big Blue Bus,,active,https://files.mobilitydatabase.org/mdb-37/latest.zip,0.038739080531998364
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2149,BurbankBus,,active,https://files.mobilitydatabase.org/mdb-2149/latest.zip,0.003616418548929483
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-296,Calabasas Transit System,,inactive,https://files.mobilitydatabase.org/mdb-296/latest.zip,0.0039788791926557605
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-298,Carson Circuit,,inactive,https://files.mobilitydatabase.org/mdb-298/latest.zip,0.005757057986627642
+51445,"Los Angeles--Long Beach--Anaheim, CA",ntd-90258,Carson Transportation Services,,active,https://files.mobilitydatabase.org/ntd-90258/latest.zip,0.002533225223999847
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-299,Catalina Express,,active,https://files.mobilitydatabase.org/mdb-299/latest.zip,0.2657122768451129
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-300,Catalina Flyer,,inactive,https://files.mobilitydatabase.org/mdb-300/latest.zip,0.1091134486090782
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4667,Cerritos On Wheels,,active,https://files.mobilitydatabase.org/tld-4667/latest.zip,0.001878502497928497
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4454,Chapman University,,active,https://files.mobilitydatabase.org/tld-4454/latest.zip,0.027680882806555316
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2249,City of Bell (La Campana),,inactive,https://files.mobilitydatabase.org/mdb-2249/latest.zip,0.0006426167721106629
+51445,"Los Angeles--Long Beach--Anaheim, CA",ntd-90163,City of Camarillo,,active,https://files.mobilitydatabase.org/ntd-90163/latest.zip,0.4087934040299941
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-6724,City of Irvine,,active,https://files.mobilitydatabase.org/tld-6724/latest.zip,0.006132150674111549
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-1256,City of Santa Clarita Transit,,active,https://files.mobilitydatabase.org/tld-1256/latest.zip,0.1980726922050024
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-994,Commerce Municipal Bus Lines,,active,https://files.mobilitydatabase.org/mdb-994/latest.zip,0.01332944753000101
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-314,Compton Renaissance,,inactive,https://files.mobilitydatabase.org/mdb-314/latest.zip,0.004153312891522591
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2248,Cudahy Area Rapid Transit,,inactive,https://files.mobilitydatabase.org/mdb-2248/latest.zip,0.000350301406000049
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3639,Culver City Bus,,active,https://files.mobilitydatabase.org/mdb-3639/latest.zip,0.012077456575000239
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-383,DowneyLINK,,inactive,https://files.mobilitydatabase.org/mdb-383/latest.zip,0.003194560953818554
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-103,El Monte Transit,,inactive,https://files.mobilitydatabase.org/mdb-103/latest.zip,0.0034319325589384866
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2210,El Segundo Transportation,,inactive,https://files.mobilitydatabase.org/mdb-2210/latest.zip,0.0010824482633417568
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-101,Foothill Transit,,active,https://files.mobilitydatabase.org/mdb-101/latest.zip,0.13563860585399723
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2270,GTrans,,active,https://files.mobilitydatabase.org/mdb-2270/latest.zip,0.02522841044399903
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-606,Get Around Town Express,,inactive,https://files.mobilitydatabase.org/mdb-606/latest.zip,0.002647482735628804
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3097,Glendora Transportation Division,,active,https://files.mobilitydatabase.org/mdb-3097/latest.zip,0.0033650056499993034
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-623,Go West Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-623/latest.zip,0.0069114160759875184
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2648,Huntington Park Express,,inactive,https://files.mobilitydatabase.org/mdb-2648/latest.zip,0.0012066410299997755
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4781,I-Line Shuttle,,active,https://www.cityofinglewood.org/gtfs,0.0010420751859999482
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4327,LAX Flyaway,,inactive,https://files.mobilitydatabase.org/tld-4327/latest.zip,0.0666396989574689
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2250,La Puente LINK,,inactive,https://files.mobilitydatabase.org/mdb-2250/latest.zip,0.0025873096080840626
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-16,Laguna Beach Transit (LBT),,active,https://files.mobilitydatabase.org/mdb-16/latest.zip,0.0149574448000009
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-36,Lawndale Beat,,active,https://files.mobilitydatabase.org/mdb-36/latest.zip,0.0007905626283306803
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-1198,Long Beach Transit (LBT),,active,https://files.mobilitydatabase.org/mdb-1198/latest.zip,0.12540921767999894
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-28,Los Angeles County Department of Public Works (the LINK and shuttles),,active,https://files.mobilitydatabase.org/mdb-28/latest.zip,0.3773639026711137
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-29,Los Angeles County Metropolitan Transportation Authority (LA Metro),Bus,active,https://files.mobilitydatabase.org/mdb-29/latest.zip,0.5867533817599998
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-30,Los Angeles County Metropolitan Transportation Authority (LA Metro),Rail,active,https://files.mobilitydatabase.org/mdb-30/latest.zip,0.2966304838000003
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-1253,Los Angeles County Shuttles,,active,https://files.mobilitydatabase.org/tld-1253/latest.zip,0.379737302190604
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-1210,Los Angeles Department of Transportation (LADOT - DASH - Commuter Express),Bus,active,https://files.mobilitydatabase.org/mdb-1210/latest.zip,0.4517571955560067
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-570,Lynwood Trolley / Breeze,,inactive,https://files.mobilitydatabase.org/mdb-570/latest.zip,0.0022125402113405816
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-4782,Maywood Express Shuttle,,inactive,https://files.mobilitydatabase.org/tld-4782/latest.zip,0.0003617985030000162
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-96,Metrolink,,active,https://files.mobilitydatabase.org/mdb-96/latest.zip,3.067152166400008
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2201,Montebello Bus Lines,,active,https://files.mobilitydatabase.org/mdb-2201/latest.zip,0.05954793350100033
+51445,"Los Angeles--Long Beach--Anaheim, CA",tld-881,Norwalk Transit System,,active,https://files.mobilitydatabase.org/tld-881/latest.zip,0.036137677979998374
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-97,OmniTrans,,active,https://files.mobilitydatabase.org/mdb-97/latest.zip,0.1525322656950008
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-15,Orange County Transportation Authority (OCTA),,active,https://files.mobilitydatabase.org/mdb-15/latest.zip,0.2941259555980028
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-35,Palos Verdes Peninsula Transit Authority (PVPTA),,active,https://files.mobilitydatabase.org/mdb-35/latest.zip,0.01333500799778581
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-41,Pasadena Transit,,active,https://files.mobilitydatabase.org/mdb-41/latest.zip,0.010984469283999172
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-799,Playa Vista Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-799/latest.zip,0.0012725165805009626
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-98,Riverside Transit Agency,,active,https://files.mobilitydatabase.org/mdb-98/latest.zip,0.673534845714004
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3098,Rosemead Explorer,,active,https://files.mobilitydatabase.org/mdb-3098/latest.zip,0.0021435757000005068
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-812,Santa Clarita Transit,,active,https://files.mobilitydatabase.org/mdb-812/latest.zip,0.1954655707038742
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2251,Sierra Madre Gateway Coach,,inactive,https://files.mobilitydatabase.org/mdb-2251/latest.zip,0.0006663323970294025
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-40,Simi Valley Transit,,active,https://files.mobilitydatabase.org/mdb-40/latest.zip,0.017230710445728614
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2202,Spirit Bus,,active,https://files.mobilitydatabase.org/mdb-2202/latest.zip,0.0021432089370411827
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3096,Ventura County Transportation Commission,,active,https://files.mobilitydatabase.org/mdb-3096/latest.zip,0.3702269237700003
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-99,Victor Valley Transit Authority (VVTA),,inactive,https://files.mobilitydatabase.org/mdb-99/latest.zip,1.1816690843969935
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-3655,West Hollywood,West Hollywood,active,https://files.mobilitydatabase.org/mdb-3655/latest.zip,0.0012669896173632875
+51445,"Los Angeles--Long Beach--Anaheim, CA",mdb-2030,reLAXsan,,inactive,https://files.mobilitydatabase.org/mdb-2030/latest.zip,1.440245622715909
+51755,"Louisville/Jefferson County, KY--IN",mdb-2662,Transit Authority of River City (TARC),Fixed Route,active,https://files.mobilitydatabase.org/mdb-2662/latest.zip,0.08324877927591535
+53200,"Madison, WI",mdb-394,Metro Transit - City of Madison,,active,https://files.mobilitydatabase.org/mdb-394/latest.zip,0.07581319792500017
+52390,"McAllen, TX",ntd-60099,Metro McAllen,,active,https://files.mobilitydatabase.org/ntd-60099/latest.zip,0.02134716851528922
+52390,"McAllen, TX",ntd-60274,South Texas College,,inactive,https://files.mobilitydatabase.org/ntd-60274/latest.zip,0.003653140536000212
+52695,"McKinney--Frisco, TX",mdb-151,Denton County Transportation Authority (DCTA),,inactive,https://files.mobilitydatabase.org/mdb-151/latest.zip,0.13007849703018906
+56116,"Memphis, TN--MS--AR",tld-1655,"Memphis Area Transit Authority, Trolly",,inactive,https://files.mobilitydatabase.org/tld-1655/latest.zip,0.09027226114400035
+56602,"Miami--Fort Lauderdale, FL",tld-4769,Brightline,,inactive,https://files.mobilitydatabase.org/tld-4769/latest.zip,0.0573660691375471
+56602,"Miami--Fort Lauderdale, FL",mdb-1126,Brightline Trains LLC,,active,https://files.mobilitydatabase.org/mdb-1126/latest.zip,3.295610209800019
+56602,"Miami--Fort Lauderdale, FL",mdb-3534,Broward County Transit,,active,https://files.mobilitydatabase.org/mdb-3534/latest.zip,0.20952269959399578
+56602,"Miami--Fort Lauderdale, FL",mdb-2322,City of Miami Beach,,active,https://files.mobilitydatabase.org/mdb-2322/latest.zip,0.007496498078765381
+56602,"Miami--Fort Lauderdale, FL",mdb-2323,City of Miami Gardens,,active,https://files.mobilitydatabase.org/mdb-2323/latest.zip,0.005462444359889725
+56602,"Miami--Fort Lauderdale, FL",ntd-44929,LauderGO! Water Trolley,,active,https://files.mobilitydatabase.org/ntd-44929/latest.zip,2.9360644999987682e-05
+56602,"Miami--Fort Lauderdale, FL",tld-4506,Martin County Public Transit,,active,https://files.mobilitydatabase.org/tld-4506/latest.zip,0.20746932623469544
+56602,"Miami--Fort Lauderdale, FL",mdb-331,Miami-Dade Transit,,active,https://files.mobilitydatabase.org/mdb-331/latest.zip,1.213373128822003
+56602,"Miami--Fort Lauderdale, FL",mdb-332,Palm Tran,,active,https://files.mobilitydatabase.org/mdb-332/latest.zip,0.642334308893996
+56602,"Miami--Fort Lauderdale, FL",tld-492,South Florida Regional Transportation Authority,,active,https://files.mobilitydatabase.org/tld-492/latest.zip,0.1927020988732577
+56602,"Miami--Fort Lauderdale, FL",mdb-333,South Florida Regional Transportation Authority (Tri-Rail),,active,https://files.mobilitydatabase.org/mdb-333/latest.zip,0.1927020976551564
+57466,"Milwaukee, WI",mdb-2127,Milwaukee County Transit System (MCTS),,inactive,https://files.mobilitydatabase.org/mdb-2127/latest.zip,0.07025766938092129
+57466,"Milwaukee, WI",mdb-396,Waukesha Metro Transit,,inactive,https://files.mobilitydatabase.org/mdb-396/latest.zip,0.02667967534549352
+57628,"Minneapolis--St. Paul, MN",mdb-205,Metro Transit,,active,https://files.mobilitydatabase.org/mdb-205/latest.zip,0.5791369674000003
+57628,"Minneapolis--St. Paul, MN",mdb-3529,Metro Transit,Metro Micro Service Schedule (Flex),active,https://files.mobilitydatabase.org/mdb-3529/latest.zip,0.2817244113374512
+57628,"Minneapolis--St. Paul, MN",mdb-206,Minnesota Valley Transit Authority (MVTA),,active,https://files.mobilitydatabase.org/mdb-206/latest.zip,0.1462125053085242
+57628,"Minneapolis--St. Paul, MN",mdb-1279,Rochester City Lines,,inactive,https://files.mobilitydatabase.org/mdb-1279/latest.zip,2.3204935624419
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-299,Catalina Express,,active,https://files.mobilitydatabase.org/mdb-299/latest.zip,0.2657122768451129
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",tld-4454,Chapman University,,active,https://files.mobilitydatabase.org/tld-4454/latest.zip,0.027680882806555316
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",tld-6724,City of Irvine,,active,https://files.mobilitydatabase.org/tld-6724/latest.zip,0.006132150674111549
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-2361,Dana Point Trolley,,active,https://files.mobilitydatabase.org/mdb-2361/latest.zip,0.002233416313959576
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-16,Laguna Beach Transit (LBT),,active,https://files.mobilitydatabase.org/mdb-16/latest.zip,0.0149574448000009
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-96,Metrolink,,active,https://files.mobilitydatabase.org/mdb-96/latest.zip,3.067152166400008
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",tld-7930,Mission Viejo,,active,https://files.mobilitydatabase.org/tld-7930/latest.zip,0.003984886156988103
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-15,Orange County Transportation Authority (OCTA),,active,https://files.mobilitydatabase.org/mdb-15/latest.zip,0.2941259555980028
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-98,Riverside Transit Agency,,active,https://files.mobilitydatabase.org/mdb-98/latest.zip,0.673534845714004
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-2362,San Clemente Trolley,,active,https://files.mobilitydatabase.org/mdb-2362/latest.zip,0.0031461283922050044
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-2235,San Juan Capistrano Free Weekend Trolley,,active,https://files.mobilitydatabase.org/mdb-2235/latest.zip,0.000778409801679097
+57709,"Mission Viejo--Lake Forest--Laguna Niguel, CA",mdb-2030,reLAXsan,,inactive,https://files.mobilitydatabase.org/mdb-2030/latest.zip,1.440245622715909
+61273,"Nashville-Davidson, TN",mdb-361,Franklin Transit Authority,,active,https://files.mobilitydatabase.org/mdb-361/latest.zip,0.00559573202049231
+61273,"Nashville-Davidson, TN",mdb-360,Nashville MTA WeGo Public Transit,,active,https://files.mobilitydatabase.org/mdb-360/latest.zip,0.8475517682099967
+62407,"New Haven, CT",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+62407,"New Haven, CT",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+62407,"New Haven, CT",mdb-2840,Connecticut Transit,Hartford Line - Rail,active,https://files.mobilitydatabase.org/mdb-2840/latest.zip,0.26813050719499965
+62407,"New Haven, CT",mdb-530,Greater Bridgeport Transit,,active,https://files.mobilitydatabase.org/mdb-530/latest.zip,0.07748481451200119
+62407,"New Haven, CT",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+62407,"New Haven, CT",mdb-524,Metro-North Railroad,,active,https://files.mobilitydatabase.org/mdb-524/latest.zip,1.1283800944440068
+62407,"New Haven, CT",mdb-551,Middletown Area Transit (MAT),,active,https://files.mobilitydatabase.org/mdb-551/latest.zip,0.24528735029546955
+62407,"New Haven, CT",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+62407,"New Haven, CT",tld-5750,River Valley Transit,,active,https://files.mobilitydatabase.org/tld-5750/latest.zip,0.24528735029546955
+62407,"New Haven, CT",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+62407,"New Haven, CT",mdb-550,Shore Line East,,inactive,https://files.mobilitydatabase.org/mdb-550/latest.zip,1.132452729125542
+62677,"New Orleans, LA",tld-3390,Jefferson Parish Transit,,inactive,https://files.mobilitydatabase.org/tld-3390/latest.zip,0.052304339663999125
+62677,"New Orleans, LA",ntd-60032,New Orleans Regional Transit Authority (NORTA),,active,https://files.mobilitydatabase.org/ntd-60032/latest.zip,0.05983901403999915
+62677,"New Orleans, LA",ntd-60058,St. Bernard Parish,,active,https://files.mobilitydatabase.org/ntd-60058/latest.zip,0.012699300527999873
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-209,Academy Bus,,inactive,https://files.mobilitydatabase.org/mdb-209/latest.zip,0.7482123256639985
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20122,Academy Lines,,active,https://files.mobilitydatabase.org/ntd-20122/latest.zip,0.7397415519019438
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5781,Adirondack Trailways,,active,https://files.mobilitydatabase.org/tld-5781/latest.zip,30.16089049667403
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-823,Adirondack Trailways ADP,,active,https://files.mobilitydatabase.org/mdb-823/latest.zip,5.674945180745979
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-824,Adirondack Trailways NYP,,active,https://files.mobilitydatabase.org/mdb-824/latest.zip,11.740117429457001
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-826,Adirondack Trailways Pine Hill Trailways,,inactive,https://files.mobilitydatabase.org/mdb-826/latest.zip,3.5187998214599925
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20177,"Adirondack Trailways, New York Trailways, Pine Hill Trailways, Burlington Trailways",,active,https://files.mobilitydatabase.org/ntd-20177/latest.zip,30.160889001350032
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-3105,Boxcar,Boxcar Commuter Bus,active,https://files.mobilitydatabase.org/mdb-3105/latest.zip,0.17724799999999788
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20220,Broadway Bus Corporation,,inactive,https://files.mobilitydatabase.org/ntd-20220/latest.zip,0.0014135793559995281
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5787,City Of Glen Cove,,active,https://files.mobilitydatabase.org/tld-5787/latest.zip,0.001161980738999888
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-916,City of Long Beach Transportation,,active,https://files.mobilitydatabase.org/mdb-916/latest.zip,0.0011298005549997276
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-911,Clarkstown MiniTrans,,active,https://files.mobilitydatabase.org/mdb-911/latest.zip,0.01101170614499822
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+63217,"New York--Jersey City--Newark, NY--NJ",tld-4456,Columbia University,,active,https://files.mobilitydatabase.org/tld-4456/latest.zip,0.012510439517804556
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-519,Downtown Alliance,,inactive,https://files.mobilitydatabase.org/mdb-519/latest.zip,0.0002459455208864061
+63217,"New York--Jersey City--Newark, NY--NJ",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5732,Governor's Island Ferry,,inactive,https://files.mobilitydatabase.org/tld-5732/latest.zip,0.00020702161871502195
+63217,"New York--Jersey City--Newark, NY--NJ",tld-4385,Housatonic Area Regional Transit,,active,https://files.mobilitydatabase.org/tld-4385/latest.zip,0.14851827707124127
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-2312,Hudson Link,,active,https://files.mobilitydatabase.org/mdb-2312/latest.zip,0.03324823950599173
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-905,Huntington Area Rapid Transit (HART),,active,https://files.mobilitydatabase.org/mdb-905/latest.zip,0.015561699839999697
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-522,JFK Airtrain,,inactive,https://files.mobilitydatabase.org/mdb-522/latest.zip,0.0028224735980001323
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-910,Leprechaun Lines,,active,https://files.mobilitydatabase.org/mdb-910/latest.zip,0.1482479640509996
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5739,Liberty Landing Ferry,,inactive,https://files.mobilitydatabase.org/tld-5739/latest.zip,0.00012127400015879965
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-915,Lower Hudson Valley Transit,,active,https://files.mobilitydatabase.org/mdb-915/latest.zip,0.0419252576700002
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5788,MTA Metro-North Railroad,,active,https://files.mobilitydatabase.org/tld-5788/latest.zip,0.0008562892076484526
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+63217,"New York--Jersey City--Newark, NY--NJ",tld-4465,Mercy College,,active,https://files.mobilitydatabase.org/tld-4465/latest.zip,0.009608418230494567
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-524,Metro-North Railroad,,active,https://files.mobilitydatabase.org/mdb-524/latest.zip,1.1283800944440068
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-507,Metropolitan Transit Authority (MTA),Long Island Rail Road,active,https://files.mobilitydatabase.org/mdb-507/latest.zip,1.0392862439980388
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-510,Metropolitan Transit Authority (MTA),NYC Bus Company,active,https://files.mobilitydatabase.org/mdb-510/latest.zip,0.115299064678
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-511,Metropolitan Transit Authority (MTA),NYC Subway Supplemented,active,https://files.mobilitydatabase.org/mdb-511/latest.zip,0.19383609671600216
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-512,Metropolitan Transit Authority (MTA),Brooklyn Bus,active,https://files.mobilitydatabase.org/mdb-512/latest.zip,0.05093984692000171
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-513,Metropolitan Transit Authority (MTA),Manhattan Bus,active,https://files.mobilitydatabase.org/mdb-513/latest.zip,0.025137858450002753
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-514,Metropolitan Transit Authority (MTA),Staten Island Bus,active,https://files.mobilitydatabase.org/mdb-514/latest.zip,0.07460829555899971
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-516,Metropolitan Transit Authority (MTA),NYC Subway,active,https://files.mobilitydatabase.org/mdb-516/latest.zip,0.19383609671600216
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-520,Metropolitan Transit Authority (MTA),Queens Bus,active,https://files.mobilitydatabase.org/mdb-520/latest.zip,0.05647561465200129
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-528,Metropolitan Transit Authority (MTA),Bronx Bus,active,https://files.mobilitydatabase.org/mdb-528/latest.zip,0.019633487631999347
+63217,"New York--Jersey City--Newark, NY--NJ",tld-5790,Monroe Bus Lines,,active,https://files.mobilitydatabase.org/tld-5790/latest.zip,0.1618645619204797
+63217,"New York--Jersey City--Newark, NY--NJ",tld-4380,Monsey Trails,,active,https://files.mobilitydatabase.org/tld-4380/latest.zip,0.3990676229469205
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-3192,NY Waterway,,active,https://files.mobilitydatabase.org/mdb-3192/latest.zip,0.3060749724550036
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-515,NYC Ferry,,active,https://files.mobilitydatabase.org/mdb-515/latest.zip,0.07300766611800262
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-521,Nassau Inter-County Express (NICE Bus),,active,https://files.mobilitydatabase.org/mdb-521/latest.zip,0.11668038731799947
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-508,New Jersey Transit (NJ Transit),Bus,active,https://files.mobilitydatabase.org/mdb-508/latest.zip,3.670251496847013
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-509,New Jersey Transit (NJ Transit),Rail,active,https://files.mobilitydatabase.org/mdb-509/latest.zip,2.517522656059999
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-928,PART Putnam Area Rapid Transit,,active,https://files.mobilitydatabase.org/mdb-928/latest.zip,0.08445507999999792
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-517,Port Authority Trans-Hudson (PATH),,inactive,https://files.mobilitydatabase.org/mdb-517/latest.zip,0.006684210000000262
+63217,"New York--Jersey City--Newark, NY--NJ",tld-3364,Roosevelt Island Operating Corporation Tramway,,active,https://files.mobilitydatabase.org/tld-3364/latest.zip,0.0005207101534482725
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-550,Shore Line East,,inactive,https://files.mobilitydatabase.org/mdb-550/latest.zip,1.132452729125542
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20209,Somerset County,,active,https://files.mobilitydatabase.org/ntd-20209/latest.zip,0.043744679929998684
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-518,Staten Island Ferry,,active,https://files.mobilitydatabase.org/mdb-518/latest.zip,0.0034048661850008136
+63217,"New York--Jersey City--Newark, NY--NJ",tld-6909,Statue of Liberty National Monument,Statue of Liberty Ferries,inactive,https://files.mobilitydatabase.org/tld-6909/latest.zip,0.000562134228000174
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-3115,Suffolk County Transit,,active,https://files.mobilitydatabase.org/mdb-3115/latest.zip,0.7091821980239913
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20950,Sussex County Skylands Ride,,active,https://files.mobilitydatabase.org/ntd-20950/latest.zip,0.061126421687996015
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20169,Trans-Bridge Lines,,active,https://files.mobilitydatabase.org/ntd-20169/latest.zip,0.700336085456005
+63217,"New York--Jersey City--Newark, NY--NJ",tld-3368,Transport of Rockland,,inactive,https://files.mobilitydatabase.org/tld-3368/latest.zip,0.06113588000000075
+63217,"New York--Jersey City--Newark, NY--NJ",ntd-20190,Tuckerton Seaport Ferry,,inactive,https://files.mobilitydatabase.org/ntd-20190/latest.zip,0.0031490874239999416
+63217,"New York--Jersey City--Newark, NY--NJ",mdb-2353,Westchester County Bee-Line System (WCDOT),,inactive,https://files.mobilitydatabase.org/mdb-2353/latest.zip,0.22416500754900465
+64945,"Ogden--Layton, UT",mdb-170,Utah Transit Authority (UTA),,active,https://files.mobilitydatabase.org/mdb-170/latest.zip,1.0887601512480065
+65080,"Oklahoma City, OK",ntd-60118,City of Edmond,,inactive,https://files.mobilitydatabase.org/ntd-60118/latest.zip,0.020045066378778204
+65080,"Oklahoma City, OK",tld-7841,Citylink Edmond,,active,https://files.mobilitydatabase.org/tld-7841/latest.zip,0.023064774994738524
+65080,"Oklahoma City, OK",mdb-2062,Embark,,active,https://files.mobilitydatabase.org/mdb-2062/latest.zip,0.1719596864720806
+65080,"Oklahoma City, OK",ntd-60214,First Capital Trolley,,inactive,https://files.mobilitydatabase.org/ntd-60214/latest.zip,0.2637031805999973
+65269,"Omaha, NE--IA",mdb-2261,Omaha Metro,,active,https://files.mobilitydatabase.org/mdb-2261/latest.zip,0.0815984200041305
+65863,"Orlando, FL",mdb-1126,Brightline Trains LLC,,active,https://files.mobilitydatabase.org/mdb-1126/latest.zip,3.295610209800019
+65863,"Orlando, FL",mdb-347,Central Florida Regional Transit Authority (LYNX),,active,https://files.mobilitydatabase.org/mdb-347/latest.zip,0.2981844902870022
+65863,"Orlando, FL",mdb-626,Florida Department of Transportation (SunRail),,active,https://files.mobilitydatabase.org/mdb-626/latest.zip,0.1413509265960077
+65863,"Orlando, FL",mdb-1143,I-RIDE Trolley (I-RIDE),,active,https://files.mobilitydatabase.org/mdb-1143/latest.zip,0.003894928179131857
+65863,"Orlando, FL",mdb-2255,Lake County Connection,,active,https://files.mobilitydatabase.org/mdb-2255/latest.zip,0.2314335100316964
+65863,"Orlando, FL",tld-5899,Lakeland Area Mass Transit District,,active,https://files.mobilitydatabase.org/tld-5899/latest.zip,0.15102496915999905
+65863,"Orlando, FL",mdb-1157,Sanford Trolley,,inactive,https://files.mobilitydatabase.org/mdb-1157/latest.zip,0.0002542016065196658
+67105,"Palm Bay--Melbourne, FL",mdb-1126,Brightline Trains LLC,,active,https://files.mobilitydatabase.org/mdb-1126/latest.zip,3.295610209800019
+67105,"Palm Bay--Melbourne, FL",mdb-348,Sarasota County Area Transit (SCAT),,active,https://files.mobilitydatabase.org/mdb-348/latest.zip,0.24667025179951452
+67105,"Palm Bay--Melbourne, FL",ntd-40063,Space Coast Area Transit,,active,https://files.mobilitydatabase.org/ntd-40063/latest.zip,0.24667025179951452
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-209,Academy Bus,,inactive,https://files.mobilitydatabase.org/mdb-209/latest.zip,0.7482123256639985
+69076,"Philadelphia, PA--NJ--DE--MD",ntd-20122,Academy Lines,,active,https://files.mobilitydatabase.org/ntd-20122/latest.zip,0.7397415519019438
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-3178,Cecil Transit,,active,https://files.mobilitydatabase.org/mdb-3178/latest.zip,0.04432784059159955
+69076,"Philadelphia, PA--NJ--DE--MD",ntd-20208,Cross County Connection,,active,https://files.mobilitydatabase.org/ntd-20208/latest.zip,0.06269703794399739
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-1235,Delaware Transit Corporation (DART First State),,active,https://files.mobilitydatabase.org/mdb-1235/latest.zip,0.954065971823992
+69076,"Philadelphia, PA--NJ--DE--MD",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+69076,"Philadelphia, PA--NJ--DE--MD",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-501,Harford Transit LINK,,inactive,https://files.mobilitydatabase.org/mdb-501/latest.zip,0.06767186008500096
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-508,New Jersey Transit (NJ Transit),Bus,active,https://files.mobilitydatabase.org/mdb-508/latest.zip,3.670251496847013
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-509,New Jersey Transit (NJ Transit),Rail,active,https://files.mobilitydatabase.org/mdb-509/latest.zip,2.517522656059999
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-3035,PATCO Speedline,,active,https://files.mobilitydatabase.org/mdb-3035/latest.zip,0.020278643008000547
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-2877,PHLASH,Philly PHLASH,active,https://files.mobilitydatabase.org/mdb-2877/latest.zip,0.0019894176000004116
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-502,Southeastern Pennsylvania Transportation Authority (SEPTA),Bus,active,https://files.mobilitydatabase.org/mdb-502/latest.zip,0.5728795696729976
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-503,Southeastern Pennsylvania Transportation Authority (SEPTA),Rail,active,https://files.mobilitydatabase.org/mdb-503/latest.zip,0.6428632559999995
+69076,"Philadelphia, PA--NJ--DE--MD",ntd-20169,Trans-Bridge Lines,,active,https://files.mobilitydatabase.org/ntd-20169/latest.zip,0.700336085456005
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-3130,Transportation Management Association of Chester County (TMACC),,active,https://files.mobilitydatabase.org/mdb-3130/latest.zip,0.08730323071147383
+69076,"Philadelphia, PA--NJ--DE--MD",mdb-3036,Upper Merion Rambler,Upper Merion Rambler,active,https://files.mobilitydatabase.org/mdb-3036/latest.zip,0.0016343751200001016
+69192,"Phoenix West--Goodyear--Avondale, AZ",mdb-156,Groome Transportation - Arizona Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-156/latest.zip,6.089147785400194
+69192,"Phoenix West--Goodyear--Avondale, AZ",mdb-147,Valley Metro (VM),,active,https://files.mobilitydatabase.org/mdb-147/latest.zip,1.6250752195440055
+69184,"Phoenix--Mesa--Scottsdale, AZ",mdb-2206,Cat Tran Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-2206/latest.zip,1.4302592172671218
+69184,"Phoenix--Mesa--Scottsdale, AZ",ntd-99436,Gila River Transit,,inactive,https://files.mobilitydatabase.org/ntd-99436/latest.zip,0.23408334605700054
+69184,"Phoenix--Mesa--Scottsdale, AZ",mdb-156,Groome Transportation - Arizona Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-156/latest.zip,6.089147785400194
+69184,"Phoenix--Mesa--Scottsdale, AZ",mdb-147,Valley Metro (VM),,active,https://files.mobilitydatabase.org/mdb-147/latest.zip,1.6250752195440055
+69697,"Pittsburgh, PA",mdb-2262,Beaver County Transit Authority,,active,https://files.mobilitydatabase.org/mdb-2262/latest.zip,0.14064517288799738
+69697,"Pittsburgh, PA",tld-4659,Butler Transit Authority,,active,https://files.mobilitydatabase.org/tld-4659/latest.zip,0.11020580773499945
+69697,"Pittsburgh, PA",tld-7027,Fayette Area Coordinated Transportation,,active,https://files.mobilitydatabase.org/tld-7027/latest.zip,0.3130742515320055
+69697,"Pittsburgh, PA",tld-4134,Freedom Transit,,active,https://files.mobilitydatabase.org/tld-4134/latest.zip,0.10309697193600219
+69697,"Pittsburgh, PA",tld-4379,Fullington Trailways,,active,https://files.mobilitydatabase.org/tld-4379/latest.zip,17.58901269565002
+69697,"Pittsburgh, PA",tld-5783,Fullington Trailways,FAB,active,https://files.mobilitydatabase.org/tld-5783/latest.zip,17.61053108414602
+69697,"Pittsburgh, PA",tld-5503,Mid Mon Valley Transit Authority,,active,https://files.mobilitydatabase.org/tld-5503/latest.zip,0.08229851477900386
+69697,"Pittsburgh, PA",mdb-407,Mountain Line Transit Authority,,active,https://files.mobilitydatabase.org/mdb-407/latest.zip,0.5883101873528996
+69697,"Pittsburgh, PA",tld-7030,New Castle Area Transit Authority,,active,https://files.mobilitydatabase.org/tld-7030/latest.zip,0.4806806844480043
+69697,"Pittsburgh, PA",mdb-409,Port Authority of Allegheny County,,active,https://files.mobilitydatabase.org/mdb-409/latest.zip,0.21447946531200315
+69697,"Pittsburgh, PA",tld-5863,Rochester Institute of Technology,,active,https://files.mobilitydatabase.org/tld-5863/latest.zip,62.79447555915352
+69697,"Pittsburgh, PA",mdb-3113,Steel Valley Regional Transit Authority,,inactive,https://files.mobilitydatabase.org/mdb-3113/latest.zip,0.1516443933526152
+69697,"Pittsburgh, PA",ntd-50142,Steel Valley Regional Transit Authority,,inactive,https://files.mobilitydatabase.org/ntd-50142/latest.zip,0.15309390827908712
+71479,"Port St. Lucie, FL",mdb-1126,Brightline Trains LLC,,active,https://files.mobilitydatabase.org/mdb-1126/latest.zip,3.295610209800019
+71479,"Port St. Lucie, FL",ntd-40104,Indian River Transit,,active,https://files.mobilitydatabase.org/ntd-40104/latest.zip,0.10801640672596388
+71479,"Port St. Lucie, FL",tld-4506,Martin County Public Transit,,active,https://files.mobilitydatabase.org/tld-4506/latest.zip,0.20746932623469544
+71479,"Port St. Lucie, FL",mdb-332,Palm Tran,,active,https://files.mobilitydatabase.org/mdb-332/latest.zip,0.642334308893996
+71317,"Portland, OR--WA",mdb-258,C-TRAN,Clark County Public Transportation Benefit Area,active,https://files.mobilitydatabase.org/mdb-258/latest.zip,0.14320935062200413
+71317,"Portland, OR--WA",mdb-3129,C-TRAN,The Current (C-TRAN Flex),active,https://www.c-tran.com/images/Google/TheCurrent_GTFSFlex.zip,0.12942802901622838
+71317,"Portland, OR--WA",mdb-252,Canby Area Transit (CAT),,active,https://files.mobilitydatabase.org/mdb-252/latest.zip,0.04891907303086305
+71317,"Portland, OR--WA",mdb-127,Caravan Airport Transportation,,inactive,https://files.mobilitydatabase.org/mdb-127/latest.zip,1.7312887269397914
+71317,"Portland, OR--WA",mdb-639,Cascade POINT,,inactive,https://files.mobilitydatabase.org/mdb-639/latest.zip,0.753128217962496
+71317,"Portland, OR--WA",mdb-139,Central Oregon Breeze,,active,https://files.mobilitydatabase.org/mdb-139/latest.zip,2.362552324581721
+71317,"Portland, OR--WA",mdb-128,Cherriots,,inactive,https://files.mobilitydatabase.org/mdb-128/latest.zip,0.5059655133360007
+71317,"Portland, OR--WA",mdb-129,City 2 City Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-129/latest.zip,0.7457546610860889
+71317,"Portland, OR--WA",mdb-312,ClackCo Connects (Clackamas County),,active,https://files.mobilitydatabase.org/mdb-312/latest.zip,0.0437805589989913
+71317,"Portland, OR--WA",mdb-2740,ClackCo Connects (Clackamas County),Static feed for realtime,active,https://files.mobilitydatabase.org/mdb-2740/latest.zip,0.04785716483846354
+71317,"Portland, OR--WA",mdb-2741,ClackCo Connects (Clackamas County),Flex,active,https://files.mobilitydatabase.org/mdb-2741/latest.zip,0.0437805589989913
+71317,"Portland, OR--WA",mdb-257,Clackamas Community College (CCC) Xpress,,inactive,https://files.mobilitydatabase.org/mdb-257/latest.zip,0.0016447586502093766
+71317,"Portland, OR--WA",mdb-260,Columbia Area Transit (CAT),,active,https://files.mobilitydatabase.org/mdb-260/latest.zip,0.20493560517181886
+71317,"Portland, OR--WA",mdb-3037,Columbia County Rider,,active,https://files.mobilitydatabase.org/mdb-3037/latest.zip,0.14787915094407542
+71317,"Portland, OR--WA",tld-4210,Columbia County Rider,,active,https://files.mobilitydatabase.org/tld-4210/latest.zip,0.14787915094407542
+71317,"Portland, OR--WA",mdb-568,Lower Columbia CAP (Community Action Program),,active,https://files.mobilitydatabase.org/mdb-568/latest.zip,0.16050362785067612
+71317,"Portland, OR--WA",mdb-580,Mount Adams Transportation Service,,active,https://files.mobilitydatabase.org/mdb-580/latest.zip,3.7601004997799863
+71317,"Portland, OR--WA",mdb-638,NorthWest POINT,,inactive,https://files.mobilitydatabase.org/mdb-638/latest.zip,0.8742244755397364
+71317,"Portland, OR--WA",mdb-800,Oregon Department of Transportation,,active,https://files.mobilitydatabase.org/mdb-800/latest.zip,33.48110432421614
+71317,"Portland, OR--WA",mdb-132,Oregon Express Shuttle,,active,https://files.mobilitydatabase.org/mdb-132/latest.zip,0.7080592416128538
+71317,"Portland, OR--WA",mdb-133,Pacific Crest Bus Lines,,active,https://files.mobilitydatabase.org/mdb-133/latest.zip,9.636733362237733
+71317,"Portland, OR--WA",mdb-253,Ride Connection,,active,https://files.mobilitydatabase.org/mdb-253/latest.zip,0.0968212662989488
+71317,"Portland, OR--WA",mdb-259,RiverCities Transit (RCT),,active,https://files.mobilitydatabase.org/mdb-259/latest.zip,0.21321875598901752
+71317,"Portland, OR--WA",mdb-261,Sandy Area Metro (SAM),,active,https://files.mobilitydatabase.org/mdb-261/latest.zip,0.18650055891614775
+71317,"Portland, OR--WA",mdb-2739,Sandy Area Metro (SAM),Static feed for realtime,active,https://files.mobilitydatabase.org/mdb-2739/latest.zip,0.1882306445979982
+71317,"Portland, OR--WA",mdb-1284,Shuttle Oregon,,inactive,https://files.mobilitydatabase.org/mdb-1284/latest.zip,3.3645015852965314
+71317,"Portland, OR--WA",mdb-262,Skamania County Transit,,active,https://files.mobilitydatabase.org/mdb-262/latest.zip,0.3027447862049951
+71317,"Portland, OR--WA",mdb-883,South Clackamas Transportation District,,active,https://files.mobilitydatabase.org/mdb-883/latest.zip,0.023620162056710466
+71317,"Portland, OR--WA",mdb-2706,South Metro Area Regional Transit (SMART),,active,https://files.mobilitydatabase.org/mdb-2706/latest.zip,0.23329741175999819
+71317,"Portland, OR--WA",tld-4211,Sunset Empire Transportation District,,active,https://files.mobilitydatabase.org/tld-4211/latest.zip,0.8614254266186969
+71317,"Portland, OR--WA",mdb-246,"Sunset Empire Transportation District (SETD), Tillamook County Transportation District, Columbia County Rider",,active,https://files.mobilitydatabase.org/mdb-246/latest.zip,1.699359793008372
+71317,"Portland, OR--WA",mdb-255,Swan Island Evening Shuttle,,active,https://files.mobilitydatabase.org/mdb-255/latest.zip,0.14687047650729027
+71317,"Portland, OR--WA",mdb-247,"TriMet, Portland Streetcar",,active,https://files.mobilitydatabase.org/mdb-247/latest.zip,0.27580382400000025
+71317,"Portland, OR--WA",mdb-633,Valley Retriever Busline,,inactive,https://files.mobilitydatabase.org/mdb-633/latest.zip,4.056881697395694
+71317,"Portland, OR--WA",mdb-254,Washington Park Shuttle,,active,https://files.mobilitydatabase.org/mdb-254/latest.zip,0.00020741587559218347
+71317,"Portland, OR--WA",mdb-831,Water Avenue Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-831/latest.zip,0.00017695443030951708
+71317,"Portland, OR--WA",mdb-250,Yamhill County Transit Area,,active,https://files.mobilitydatabase.org/mdb-250/latest.zip,0.4843892247479946
+72505,"Providence, RI--MA",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+72505,"Providence, RI--MA",mdb-554,Block Island Ferry,,active,https://files.mobilitydatabase.org/mdb-554/latest.zip,0.2083354818400069
+72505,"Providence, RI--MA",mdb-2299,Blue Apple Bus Company,,active,https://files.mobilitydatabase.org/mdb-2299/latest.zip,0.0796677262216719
+72505,"Providence, RI--MA",ntd-10004,Brockton Area Transit Authority,,active,https://files.mobilitydatabase.org/ntd-10004/latest.zip,0.10899112832793309
+72505,"Providence, RI--MA",mdb-422,Brockton Area Transit Authority (BAT),,active,https://files.mobilitydatabase.org/mdb-422/latest.zip,0.07246359607485887
+72505,"Providence, RI--MA",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+72505,"Providence, RI--MA",mdb-555,DATTCO Motorcoach,,inactive,https://files.mobilitydatabase.org/mdb-555/latest.zip,0.1172365849750069
+72505,"Providence, RI--MA",mdb-418,Greater Attleboro Taunton Regional Transit Authority (GATRA),,inactive,https://files.mobilitydatabase.org/mdb-418/latest.zip,0.44213894840968443
+72505,"Providence, RI--MA",mdb-437,Massachusetts Bay Transportation Authority (MBTA),,active,https://files.mobilitydatabase.org/mdb-437/latest.zip,1.9126028335100067
+72505,"Providence, RI--MA",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+72505,"Providence, RI--MA",mdb-439,MetroWest Regional Transit Authority (MWRTA),,active,https://files.mobilitydatabase.org/mdb-439/latest.zip,0.13714764302182203
+72505,"Providence, RI--MA",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+72505,"Providence, RI--MA",mdb-556,Plymouth & Brockton Street Railway Co,,active,https://files.mobilitydatabase.org/mdb-556/latest.zip,0.6545021242607199
+72505,"Providence, RI--MA",mdb-624,Rhode Island Public Transit Authority,,active,https://files.mobilitydatabase.org/mdb-624/latest.zip,0.4356078436320013
+72505,"Providence, RI--MA",ntd-20226,SeaStreak Ferries,,active,https://files.mobilitydatabase.org/ntd-20226/latest.zip,5.539909570860002
+72505,"Providence, RI--MA",mdb-421,Southeastern Regional Transit Authority (SRTA),,active,https://files.mobilitydatabase.org/mdb-421/latest.zip,0.0922601815919991
+72505,"Providence, RI--MA",mdb-419,Vineyard Fast Ferry,,inactive,https://files.mobilitydatabase.org/mdb-419/latest.zip,0.1097788639100703
+72559,"Provo--Orem, UT",mdb-170,Utah Transit Authority (UTA),,active,https://files.mobilitydatabase.org/mdb-170/latest.zip,1.0887601512480065
+73261,"Raleigh, NC",mdb-2074,Capital Area Transit (GoRaleigh),,active,https://files.mobilitydatabase.org/mdb-2074/latest.zip,0.09843253099600133
+73261,"Raleigh, NC",mdb-2277,GoCary,,active,https://files.mobilitydatabase.org/mdb-2277/latest.zip,0.022416597635000493
+73261,"Raleigh, NC",tld-98,GoDurham,,active,https://files.mobilitydatabase.org/tld-98/latest.zip,0.04793313337540307
+73261,"Raleigh, NC",mdb-3183,GoTriangle,,active,https://files.mobilitydatabase.org/mdb-3183/latest.zip,0.4504464506879966
+73261,"Raleigh, NC",mdb-2245,North Carolina State University (NCSU),,active,https://files.mobilitydatabase.org/mdb-2245/latest.zip,0.002069533098036423
+73261,"Raleigh, NC",tld-202,Research Triangle Regional Public Transportation Authority,,active,https://files.mobilitydatabase.org/tld-202/latest.zip,0.4504464506879966
+74179,"Reno, NV--CA",mdb-3206,Devils Postpile National Monument,Reds Meadow Shuttle,active,https://files.mobilitydatabase.org/mdb-3206/latest.zip,9.477711023727753
+74179,"Reno, NV--CA",mdb-25,Eastern Sierra Transit,,active,https://files.mobilitydatabase.org/mdb-25/latest.zip,9.477711023727753
+74179,"Reno, NV--CA",mdb-2328,North Lake Tahoe Express,24 hour advance reservations required,active,https://files.mobilitydatabase.org/mdb-2328/latest.zip,0.17067962356899927
+74179,"Reno, NV--CA",mdb-120,Regional Transportation Commission (RTC),,active,https://files.mobilitydatabase.org/mdb-120/latest.zip,0.0990364108310015
+74179,"Reno, NV--CA",mdb-113,Sage Stage,,active,https://files.mobilitydatabase.org/mdb-113/latest.zip,7.120001984297251
+74746,"Richmond, VA",mdb-235,Blackstone Area Bus Service,,active,https://files.mobilitydatabase.org/mdb-235/latest.zip,1.006725581020062
+74746,"Richmond, VA",mdb-3518,GRTC (Greater Richmond Transit Company),,active,https://files.mobilitydatabase.org/mdb-3518/latest.zip,0.1585620597999995
+74746,"Richmond, VA",mdb-591,Petersburg Area Transit,,active,https://files.mobilitydatabase.org/mdb-591/latest.zip,0.08302807267054627
+74746,"Richmond, VA",mdb-2441,Petersburg Area Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2441/latest.zip,0.08302807267054627
+74746,"Richmond, VA",mdb-3506,Virginia Breeze,,active,https://files.mobilitydatabase.org/mdb-3506/latest.zip,14.636577491984015
+75340,"Riverside--San Bernardino, CA",mdb-106,Beaumont Transit,,active,https://files.mobilitydatabase.org/mdb-106/latest.zip,0.0928767851320899
+75340,"Riverside--San Bernardino, CA",mdb-220,City of Banning Transit,,active,https://files.mobilitydatabase.org/mdb-220/latest.zip,0.008444054010520324
+75340,"Riverside--San Bernardino, CA",mdb-104,Corona Cruiser,,active,https://files.mobilitydatabase.org/mdb-104/latest.zip,0.00808947202916606
+75340,"Riverside--San Bernardino, CA",mdb-101,Foothill Transit,,active,https://files.mobilitydatabase.org/mdb-101/latest.zip,0.13563860585399723
+75340,"Riverside--San Bernardino, CA",mdb-30,Los Angeles County Metropolitan Transportation Authority (LA Metro),Rail,active,https://files.mobilitydatabase.org/mdb-30/latest.zip,0.2966304838000003
+75340,"Riverside--San Bernardino, CA",mdb-96,Metrolink,,active,https://files.mobilitydatabase.org/mdb-96/latest.zip,3.067152166400008
+75340,"Riverside--San Bernardino, CA",mdb-107,Mountain Transit,,active,https://files.mobilitydatabase.org/mdb-107/latest.zip,0.09200772896506958
+75340,"Riverside--San Bernardino, CA",mdb-97,OmniTrans,,active,https://files.mobilitydatabase.org/mdb-97/latest.zip,0.1525322656950008
+75340,"Riverside--San Bernardino, CA",mdb-15,Orange County Transportation Authority (OCTA),,active,https://files.mobilitydatabase.org/mdb-15/latest.zip,0.2941259555980028
+75340,"Riverside--San Bernardino, CA",mdb-98,Riverside Transit Agency,,active,https://files.mobilitydatabase.org/mdb-98/latest.zip,0.673534845714004
+75340,"Riverside--San Bernardino, CA",tld-461,SunLine Transit Agency,,active,https://files.mobilitydatabase.org/tld-461/latest.zip,0.9231943953739946
+75340,"Riverside--San Bernardino, CA",mdb-99,Victor Valley Transit Authority (VVTA),,inactive,https://files.mobilitydatabase.org/mdb-99/latest.zip,1.1816690843969935
+75340,"Riverside--San Bernardino, CA",mdb-2030,reLAXsan,,inactive,https://files.mobilitydatabase.org/mdb-2030/latest.zip,1.440245622715909
+75664,"Rochester, NY",mdb-824,Adirondack Trailways NYP,,active,https://files.mobilitydatabase.org/mdb-824/latest.zip,11.740117429457001
+75664,"Rochester, NY",mdb-233,Birnie Bus,,active,https://files.mobilitydatabase.org/mdb-233/latest.zip,5.814516686405997
+75664,"Rochester, NY",mdb-588,Herkimer-Oneida Counties Transportation Study (HOCTS),,inactive,https://files.mobilitydatabase.org/mdb-588/latest.zip,5.814516686405997
+75664,"Rochester, NY",mdb-825,New York Trailways,,inactive,https://files.mobilitydatabase.org/mdb-825/latest.zip,11.754617828030028
+75664,"Rochester, NY",mdb-3114,Rochester Transit Service,Livingston County,active,https://files.mobilitydatabase.org/mdb-3114/latest.zip,0.33219780267799615
+75664,"Rochester, NY",tld-1201,Rochester-Genesee Regional Transportation Authority,Wayne ,active,https://files.mobilitydatabase.org/tld-1201/latest.zip,0.27734698431299687
+75664,"Rochester, NY",tld-7041,Rochester-Genesee Regional Transportation Authority,Ontario,active,https://files.mobilitydatabase.org/tld-7041/latest.zip,0.08418899066100083
+75664,"Rochester, NY",mdb-533,Rochester-Genesee Regional Transportation Authority (RGRTA),,active,https://files.mobilitydatabase.org/mdb-533/latest.zip,0.16449631237899948
+77068,"Sacramento, CA",mdb-92,Amador Transit,,active,https://files.mobilitydatabase.org/mdb-92/latest.zip,0.28348590504545235
+77068,"Sacramento, CA",mdb-2295,Amtrak San Joaquins,,active,https://files.mobilitydatabase.org/mdb-2295/latest.zip,17.64167243334211
+77068,"Sacramento, CA",mdb-74,Capitol Corridor Joint Powers Authority (Capitol Corridor),,active,https://files.mobilitydatabase.org/mdb-74/latest.zip,2.5797913507620183
+77068,"Sacramento, CA",mdb-75,El Dorado Transit,,active,https://files.mobilitydatabase.org/mdb-75/latest.zip,0.6336938299769987
+77068,"Sacramento, CA",mdb-3620,Elk Grove Transit,,active,https://files.mobilitydatabase.org/mdb-3620/latest.zip,0.037025987654998725
+77068,"Sacramento, CA",mdb-76,Fairfield and Suisun Transit (FAST Transit),,inactive,https://files.mobilitydatabase.org/mdb-76/latest.zip,0.5578341221815077
+77068,"Sacramento, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+77068,"Sacramento, CA",mdb-3663,Placer County Transit,,active,https://files.mobilitydatabase.org/mdb-3663/latest.zip,0.43923817225915474
+77068,"Sacramento, CA",mdb-3031,Redding Area Bus Authority,,active,https://files.mobilitydatabase.org/mdb-3031/latest.zip,2.126286839742768
+77068,"Sacramento, CA",mdb-1067,Roseville Transit,,active,https://files.mobilitydatabase.org/mdb-1067/latest.zip,0.06787416607200097
+77068,"Sacramento, CA",mdb-3621,Sacramento Regional Transit (SacRT),,active,https://files.mobilitydatabase.org/mdb-3621/latest.zip,0.22137914211700233
+77068,"Sacramento, CA",mdb-886,San Joaquin Regional Transit District (RTD),,active,https://files.mobilitydatabase.org/mdb-886/latest.zip,0.7922433841403504
+77068,"Sacramento, CA",mdb-3633,Solano County Transit (SolTrans),,active,https://files.mobilitydatabase.org/mdb-3633/latest.zip,0.10605006533000043
+77068,"Sacramento, CA",mdb-3622,South County Transit Link,,active,https://files.mobilitydatabase.org/mdb-3622/latest.zip,0.15278515899700224
+77068,"Sacramento, CA",mdb-159,Verde Lynx,,inactive,https://files.mobilitydatabase.org/mdb-159/latest.zip,36.90315358329257
+77068,"Sacramento, CA",mdb-1295,Yolo County Transportation District (Yolobus),,inactive,https://files.mobilitydatabase.org/mdb-1295/latest.zip,0.138885842108245
+77068,"Sacramento, CA",mdb-79,Yuba-Sutter Transit,,active,https://files.mobilitydatabase.org/mdb-79/latest.zip,0.37062292664429575
+78499,"Salt Lake City, UT",tld-7037,High Valley Transit,,active,https://files.mobilitydatabase.org/tld-7037/latest.zip,0.17632213358820265
+78499,"Salt Lake City, UT",mdb-170,Utah Transit Authority (UTA),,active,https://files.mobilitydatabase.org/mdb-170/latest.zip,1.0887601512480065
+78580,"San Antonio, TX",tld-217,VIA Metropolitan Transit,,active,https://files.mobilitydatabase.org/tld-217/latest.zip,0.16324080047599987
+78661,"San Diego, CA",mdb-96,Metrolink,,active,https://files.mobilitydatabase.org/mdb-96/latest.zip,3.067152166400008
+78661,"San Diego, CA",mdb-13,"San Diego International Airport, Metropolitan Transit System (MTS)",,active,https://files.mobilitydatabase.org/mdb-13/latest.zip,0.7808085508146742
+78661,"San Diego, CA",mdb-2030,reLAXsan,,inactive,https://files.mobilitydatabase.org/mdb-2030/latest.zip,1.440245622715909
+78904,"San Francisco--Oakland, CA",mdb-2455,Alameda-Contra Costa Transit District (AC Transit),,active,https://files.mobilitydatabase.org/mdb-2455/latest.zip,0.3236337753849967
+78904,"San Francisco--Oakland, CA",mdb-595,"Alcatraz Cruises - Hornblower, Angel Island Tiburon Ferry, Blue & Gold Fleet",,inactive,https://files.mobilitydatabase.org/mdb-595/latest.zip,0.00657560021999992
+78904,"San Francisco--Oakland, CA",mdb-2684,Altamont Corridor Express,,active,https://files.mobilitydatabase.org/mdb-2684/latest.zip,0.4655422847399924
+78904,"San Francisco--Oakland, CA",mdb-2295,Amtrak San Joaquins,,active,https://files.mobilitydatabase.org/mdb-2295/latest.zip,17.64167243334211
+78904,"San Francisco--Oakland, CA",mdb-53,Bay Area Rapid Transit (BART),,active,https://files.mobilitydatabase.org/mdb-53/latest.zip,0.44839094256725837
+78904,"San Francisco--Oakland, CA",mdb-1178,Blue & Gold Fleet,,inactive,https://files.mobilitydatabase.org/mdb-1178/latest.zip,0.06805663098000576
+78904,"San Francisco--Oakland, CA",mdb-54,Caltrain,,active,https://files.mobilitydatabase.org/mdb-54/latest.zip,0.6538805081396093
+78904,"San Francisco--Oakland, CA",mdb-74,Capitol Corridor Joint Powers Authority (Capitol Corridor),,active,https://files.mobilitydatabase.org/mdb-74/latest.zip,2.5797913507620183
+78904,"San Francisco--Oakland, CA",mdb-61,Commute.org San Mateo County Shuttles,,active,https://files.mobilitydatabase.org/mdb-61/latest.zip,0.0976105483041894
+78904,"San Francisco--Oakland, CA",mdb-2421,County Connection (CCCTA),,active,https://files.mobilitydatabase.org/mdb-2421/latest.zip,0.14995106425599772
+78904,"San Francisco--Oakland, CA",mdb-2224,Emery Go-Round,,active,https://files.mobilitydatabase.org/mdb-2224/latest.zip,0.0010626930599997742
+78904,"San Francisco--Oakland, CA",mdb-76,Fairfield and Suisun Transit (FAST Transit),,inactive,https://files.mobilitydatabase.org/mdb-76/latest.zip,0.5578341221815077
+78904,"San Francisco--Oakland, CA",mdb-3208,Golden Gate National Recreation Area (Alcatraz Island),Alcatraz Cruises Ferry,inactive,https://files.mobilitydatabase.org/mdb-3208/latest.zip,0.00032487060884646695
+78904,"San Francisco--Oakland, CA",mdb-67,Golden Gate Transit,,active,https://files.mobilitydatabase.org/mdb-67/latest.zip,0.29431376124000086
+78904,"San Francisco--Oakland, CA",mdb-64,Livermore Amador Valley Transit Authority,,inactive,https://files.mobilitydatabase.org/mdb-64/latest.zip,0.10922929312000064
+78904,"San Francisco--Oakland, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+78904,"San Francisco--Oakland, CA",mdb-2937,Marin Transit,,active,https://files.mobilitydatabase.org/mdb-2937/latest.zip,0.10572397207500141
+78904,"San Francisco--Oakland, CA",mdb-51,Mission Bay Transportation Management Association (TMA),,active,https://files.mobilitydatabase.org/mdb-51/latest.zip,0.0007410354962981321
+78904,"San Francisco--Oakland, CA",mdb-55,Modesto Area Express,,inactive,https://files.mobilitydatabase.org/mdb-55/latest.zip,0.7398381597360045
+78904,"San Francisco--Oakland, CA",mdb-2708,SamTrans,,active,https://files.mobilitydatabase.org/mdb-2708/latest.zip,0.16399119378600036
+78904,"San Francisco--Oakland, CA",mdb-3143,San Francisco Bay Ferry,,active,https://files.mobilitydatabase.org/mdb-3143/latest.zip,0.06805663098000576
+78904,"San Francisco--Oakland, CA",mdb-2886,San Francisco Municipal Transportation Agency (SFMTA - Muni),,active,https://files.mobilitydatabase.org/mdb-2886/latest.zip,0.017822403284999566
+78904,"San Francisco--Oakland, CA",mdb-810,San Leandro Links,,inactive,https://files.mobilitydatabase.org/mdb-810/latest.zip,0.0009710228054630416
+78904,"San Francisco--Oakland, CA",mdb-57,Santa Clara Valley Transportation Authority (VTA),,active,https://files.mobilitydatabase.org/mdb-57/latest.zip,0.30178906603999645
+78904,"San Francisco--Oakland, CA",mdb-80,SolTrans,,active,https://files.mobilitydatabase.org/mdb-80/latest.zip,0.36473558138999984
+78904,"San Francisco--Oakland, CA",mdb-66,Sonoma County Airport Express,,inactive,https://files.mobilitydatabase.org/mdb-66/latest.zip,0.5306139711946928
+78904,"San Francisco--Oakland, CA",mdb-70,Sonoma County Transit (SCT),,inactive,https://files.mobilitydatabase.org/mdb-70/latest.zip,0.47186146475407287
+78904,"San Francisco--Oakland, CA",mdb-3222,Sonoma Marin Area Rail Transit (SMART),,active,https://files.mobilitydatabase.org/mdb-3222/latest.zip,0.1840285201413221
+78904,"San Francisco--Oakland, CA",mdb-59,Stanford Marguerite Shuttle (SMS),,active,https://files.mobilitydatabase.org/mdb-59/latest.zip,0.044515268285149484
+78904,"San Francisco--Oakland, CA",mdb-2273,Stanislaus Regional Transit (StaRT),,active,https://files.mobilitydatabase.org/mdb-2273/latest.zip,0.7391689921820016
+78904,"San Francisco--Oakland, CA",mdb-2186,Stanislaus Regional Transit Authority,Flex,inactive,https://files.mobilitydatabase.org/mdb-2186/latest.zip,0.8683888146985892
+78904,"San Francisco--Oakland, CA",mdb-1332,Stanislaus Regional Transit Authority (StanRTA),,inactive,https://files.mobilitydatabase.org/mdb-1332/latest.zip,0.7398381597360045
+78904,"San Francisco--Oakland, CA",mdb-52,Tideline Water Taxi,,inactive,https://files.mobilitydatabase.org/mdb-52/latest.zip,0.011581674001587047
+78904,"San Francisco--Oakland, CA",mdb-628,Union City Transit,,inactive,https://files.mobilitydatabase.org/mdb-628/latest.zip,0.0035493267420001694
+78904,"San Francisco--Oakland, CA",mdb-226,University of California Berkeley Shuttle (Bear Transit),,inactive,https://files.mobilitydatabase.org/mdb-226/latest.zip,0.005291689419228466
+78904,"San Francisco--Oakland, CA",mdb-1288,VINE Transit,,active,https://files.mobilitydatabase.org/mdb-1288/latest.zip,0.3542269048135976
+78904,"San Francisco--Oakland, CA",mdb-2238,West Berkeley Shuttle,,active,https://files.mobilitydatabase.org/mdb-2238/latest.zip,0.00021572240686487906
+78904,"San Francisco--Oakland, CA",mdb-78,WestCAT,,active,https://files.mobilitydatabase.org/mdb-78/latest.zip,0.07543226731296777
+79039,"San Jose, CA",mdb-2455,Alameda-Contra Costa Transit District (AC Transit),,active,https://files.mobilitydatabase.org/mdb-2455/latest.zip,0.3236337753849967
+79039,"San Jose, CA",mdb-2684,Altamont Corridor Express,,active,https://files.mobilitydatabase.org/mdb-2684/latest.zip,0.4655422847399924
+79039,"San Jose, CA",mdb-53,Bay Area Rapid Transit (BART),,active,https://files.mobilitydatabase.org/mdb-53/latest.zip,0.44839094256725837
+79039,"San Jose, CA",mdb-54,Caltrain,,active,https://files.mobilitydatabase.org/mdb-54/latest.zip,0.6538805081396093
+79039,"San Jose, CA",mdb-74,Capitol Corridor Joint Powers Authority (Capitol Corridor),,active,https://files.mobilitydatabase.org/mdb-74/latest.zip,2.5797913507620183
+79039,"San Jose, CA",mdb-61,Commute.org San Mateo County Shuttles,,active,https://files.mobilitydatabase.org/mdb-61/latest.zip,0.0976105483041894
+79039,"San Jose, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+79039,"San Jose, CA",mdb-55,Modesto Area Express,,inactive,https://files.mobilitydatabase.org/mdb-55/latest.zip,0.7398381597360045
+79039,"San Jose, CA",mdb-2883,Mountain View Community Shuttle,,active,https://files.mobilitydatabase.org/mdb-2883/latest.zip,0.0022286322765263725
+79039,"San Jose, CA",mdb-2880,Mountain View Transportation Management Association (MVgo),,active,https://files.mobilitydatabase.org/mdb-2880/latest.zip,0.002795494527898346
+79039,"San Jose, CA",mdb-2708,SamTrans,,active,https://files.mobilitydatabase.org/mdb-2708/latest.zip,0.16399119378600036
+79039,"San Jose, CA",mdb-57,Santa Clara Valley Transportation Authority (VTA),,active,https://files.mobilitydatabase.org/mdb-57/latest.zip,0.30178906603999645
+79039,"San Jose, CA",mdb-2425,Santa Cruz Metro (SCMTD),,active,https://files.mobilitydatabase.org/mdb-2425/latest.zip,0.21247527254399753
+79039,"San Jose, CA",mdb-59,Stanford Marguerite Shuttle (SMS),,active,https://files.mobilitydatabase.org/mdb-59/latest.zip,0.044515268285149484
+79039,"San Jose, CA",mdb-2273,Stanislaus Regional Transit (StaRT),,active,https://files.mobilitydatabase.org/mdb-2273/latest.zip,0.7391689921820016
+79039,"San Jose, CA",mdb-2186,Stanislaus Regional Transit Authority,Flex,inactive,https://files.mobilitydatabase.org/mdb-2186/latest.zip,0.8683888146985892
+79039,"San Jose, CA",mdb-1332,Stanislaus Regional Transit Authority (StanRTA),,inactive,https://files.mobilitydatabase.org/mdb-1332/latest.zip,0.7398381597360045
+80389,"Seattle--Tacoma, WA",ntd-40-1,Central Puget Sound Regional Transit Authority,,active,https://files.mobilitydatabase.org/ntd-40-1/latest.zip,0.5380389560610014
+80389,"Seattle--Tacoma, WA",ntd-40-2,Central Puget Sound Regional Transit Authority,,active,https://files.mobilitydatabase.org/ntd-40-2/latest.zip,0.25105737252400173
+80389,"Seattle--Tacoma, WA",ntd-40-3,"Central Puget Sound Regional Transit Authority, Central Puget Sound Regional Transit Authority",,active,https://files.mobilitydatabase.org/ntd-40-3/latest.zip,0.321982863076005
+80389,"Seattle--Tacoma, WA",ntd-40-4,"Central Puget Sound Regional Transit Authority, Central Puget Sound Regional Transit Authority",,active,https://files.mobilitydatabase.org/ntd-40-4/latest.zip,0.48759200722789164
+80389,"Seattle--Tacoma, WA",ntd-23,City of Seattle,,active,https://files.mobilitydatabase.org/ntd-23/latest.zip,0.0001197708504300462
+80389,"Seattle--Tacoma, WA",mdb-287,Community Transit (CT),,active,https://files.mobilitydatabase.org/mdb-287/latest.zip,0.5380389560610014
+80389,"Seattle--Tacoma, WA",mdb-3038,Everett Transit,,active,https://files.mobilitydatabase.org/mdb-3038/latest.zip,0.015830611043543906
+80389,"Seattle--Tacoma, WA",mdb-2311,Homage: DʼArling Direct,,inactive,https://files.mobilitydatabase.org/mdb-2311/latest.zip,0.25110763926089613
+80389,"Seattle--Tacoma, WA",mdb-266,Intercity Transit,,active,https://files.mobilitydatabase.org/mdb-266/latest.zip,0.11261862100999803
+80389,"Seattle--Tacoma, WA",mdb-280,Island Transit,,active,https://files.mobilitydatabase.org/mdb-280/latest.zip,0.3081959675257395
+80389,"Seattle--Tacoma, WA",mdb-1330,King County Metro,,active,https://files.mobilitydatabase.org/mdb-1330/latest.zip,0.48759222346398906
+80389,"Seattle--Tacoma, WA",mdb-1304,Kitsap Transit,,inactive,https://files.mobilitydatabase.org/mdb-1304/latest.zip,0.2270829572580026
+80389,"Seattle--Tacoma, WA",mdb-264,Mason Transit Authority,,active,https://files.mobilitydatabase.org/mdb-264/latest.zip,0.35966951840225336
+80389,"Seattle--Tacoma, WA",mdb-269,Microsoft Shuttles,,inactive,https://files.mobilitydatabase.org/mdb-269/latest.zip,0.0350094679220005
+80389,"Seattle--Tacoma, WA",mdb-2326,Muckleshoot Tribal Transit,,active,https://files.mobilitydatabase.org/mdb-2326/latest.zip,0.010888445159081713
+80389,"Seattle--Tacoma, WA",mdb-2327,Nisqually Transit,,inactive,https://files.mobilitydatabase.org/mdb-2327/latest.zip,0.27651336149169536
+80389,"Seattle--Tacoma, WA",tld-2289,Pierce County Ferries,,active,https://files.mobilitydatabase.org/tld-2289/latest.zip,0.0012044832589345306
+80389,"Seattle--Tacoma, WA",mdb-265,Pierce Transit,,active,https://files.mobilitydatabase.org/mdb-265/latest.zip,0.25105737252400173
+80389,"Seattle--Tacoma, WA",tld-2290,Seattle Center Monorail,,active,https://files.mobilitydatabase.org/tld-2290/latest.zip,0.0001197708504300462
+80389,"Seattle--Tacoma, WA",mdb-270,Seattle Children's Hospital Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-270/latest.zip,0.0017383640220003762
+80389,"Seattle--Tacoma, WA",tld-5895,Skagit Transit,,active,https://files.mobilitydatabase.org/tld-5895/latest.zip,0.7381035562990385
+80389,"Seattle--Tacoma, WA",mdb-816,Snoqualmie Valley Transportation,,active,https://files.mobilitydatabase.org/mdb-816/latest.zip,0.1272073367100021
+80389,"Seattle--Tacoma, WA",tld-5755,Solid Ground,,active,https://files.mobilitydatabase.org/tld-5755/latest.zip,0.0003554044314484765
+80389,"Seattle--Tacoma, WA",mdb-268,Sound Transit,,active,https://files.mobilitydatabase.org/mdb-268/latest.zip,0.321982863076005
+80389,"Seattle--Tacoma, WA",mdb-267,"Sound Transit, Metro Transit, City of Seattle - King County Metro",,active,https://files.mobilitydatabase.org/mdb-267/latest.zip,0.48759200722789164
+80389,"Seattle--Tacoma, WA",tld-5579,Twin Transit,,active,https://files.mobilitydatabase.org/tld-5579/latest.zip,1.2215505476001478
+80389,"Seattle--Tacoma, WA",mdb-245,Washington State Department of Transportation (WSDOT Apple Line),,active,https://files.mobilitydatabase.org/mdb-245/latest.zip,15.482981751169287
+80389,"Seattle--Tacoma, WA",mdb-283,Washington State Ferries,,active,https://files.mobilitydatabase.org/mdb-283/latest.zip,0.9276057450000132
+80389,"Seattle--Tacoma, WA",mdb-1331,Washington State Ferries,,active,https://files.mobilitydatabase.org/mdb-1331/latest.zip,0.9276057450000132
+83764,"Spokane, WA",mdb-2314,Kalispel Tribal Transit (KalTran),,inactive,https://files.mobilitydatabase.org/mdb-2314/latest.zip,0.6322693322434326
+83764,"Spokane, WA",mdb-271,People for People (Community Connector),,active,https://files.mobilitydatabase.org/mdb-271/latest.zip,5.8155970619099975
+83764,"Spokane, WA",tld-5756,Special Mobility Services,,active,https://files.mobilitydatabase.org/tld-5756/latest.zip,1.4282915952099335
+83764,"Spokane, WA",mdb-290,Spokane Transit Authority (STA),,active,https://files.mobilitydatabase.org/mdb-290/latest.zip,0.18401796276499677
+83764,"Spokane, WA",mdb-2325,The Moccasin Express,,active,https://files.mobilitydatabase.org/mdb-2325/latest.zip,0.5427591337206468
+83764,"Spokane, WA",mdb-245,Washington State Department of Transportation (WSDOT Apple Line),,active,https://files.mobilitydatabase.org/mdb-245/latest.zip,15.482981751169287
+83926,"Springfield, MA--CT",mdb-537,Berkshire Regional Transit Authority (BRTA),,active,https://files.mobilitydatabase.org/mdb-537/latest.zip,0.42361502430660936
+83926,"Springfield, MA--CT",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+83926,"Springfield, MA--CT",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+83926,"Springfield, MA--CT",mdb-2840,Connecticut Transit,Hartford Line - Rail,active,https://files.mobilitydatabase.org/mdb-2840/latest.zip,0.26813050719499965
+83926,"Springfield, MA--CT",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+83926,"Springfield, MA--CT",mdb-2416,Pioneer Valley Transit Authority (PVTA),,active,https://files.mobilitydatabase.org/mdb-2416/latest.zip,0.842845238851004
+77770,"St. Louis, MO--IL",mdb-189,JeffCo Express,,inactive,https://files.mobilitydatabase.org/mdb-189/latest.zip,0.11327804558728315
+77770,"St. Louis, MO--IL",tld-4136,Madison County Transit,,inactive,https://files.mobilitydatabase.org/tld-4136/latest.zip,0.2000115757084493
+77770,"St. Louis, MO--IL",mdb-190,Metro St. Louis,,active,https://files.mobilitydatabase.org/mdb-190/latest.zip,0.3024981345449987
+85087,"Stockton, CA",mdb-2684,Altamont Corridor Express,,active,https://files.mobilitydatabase.org/mdb-2684/latest.zip,0.4655422847399924
+85087,"Stockton, CA",mdb-74,Capitol Corridor Joint Powers Authority (Capitol Corridor),,active,https://files.mobilitydatabase.org/mdb-74/latest.zip,2.5797913507620183
+85087,"Stockton, CA",mdb-2174,MOVE Stanislaus,Flex,active,https://files.mobilitydatabase.org/mdb-2174/latest.zip,4.283630542757662
+85087,"Stockton, CA",mdb-2172,Manteca Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2172/latest.zip,0.003976521883354994
+85087,"Stockton, CA",mdb-55,Modesto Area Express,,inactive,https://files.mobilitydatabase.org/mdb-55/latest.zip,0.7398381597360045
+85087,"Stockton, CA",mdb-2180,San Joaquin Regional Transit District,Flex,active,https://files.mobilitydatabase.org/mdb-2180/latest.zip,0.00013756927200038227
+85087,"Stockton, CA",mdb-886,San Joaquin Regional Transit District (RTD),,active,https://files.mobilitydatabase.org/mdb-886/latest.zip,0.7922433841403504
+85087,"Stockton, CA",mdb-2273,Stanislaus Regional Transit (StaRT),,active,https://files.mobilitydatabase.org/mdb-2273/latest.zip,0.7391689921820016
+85087,"Stockton, CA",mdb-2186,Stanislaus Regional Transit Authority,Flex,inactive,https://files.mobilitydatabase.org/mdb-2186/latest.zip,0.8683888146985892
+85087,"Stockton, CA",mdb-1332,Stanislaus Regional Transit Authority (StanRTA),,inactive,https://files.mobilitydatabase.org/mdb-1332/latest.zip,0.7398381597360045
+86599,"Tampa--St. Petersburg, FL",mdb-341,Hernando County Transit (TheBus),,inactive,https://files.mobilitydatabase.org/mdb-341/latest.zip,0.055347921421345196
+86599,"Tampa--St. Petersburg, FL",mdb-325,Hillsborough Area Regional Transit (HART),,active,https://files.mobilitydatabase.org/mdb-325/latest.zip,0.1757153159800011
+86599,"Tampa--St. Petersburg, FL",mdb-2258,Manatee County Area Transit,,active,https://files.mobilitydatabase.org/mdb-2258/latest.zip,0.155688758594996
+86599,"Tampa--St. Petersburg, FL",mdb-340,Pasco County Public Transportation,,active,https://files.mobilitydatabase.org/mdb-340/latest.zip,0.1904916707039985
+86599,"Tampa--St. Petersburg, FL",mdb-326,Pinellas Suncoast Transit Authority (PSTA),,inactive,https://files.mobilitydatabase.org/mdb-326/latest.zip,0.178707567246
+86599,"Tampa--St. Petersburg, FL",mdb-329,USF Bull Runner,,active,https://files.mobilitydatabase.org/mdb-329/latest.zip,0.0012331151725748976
+87004,"Temecula--Murrieta--Menifee, CA",mdb-96,Metrolink,,active,https://files.mobilitydatabase.org/mdb-96/latest.zip,3.067152166400008
+87004,"Temecula--Murrieta--Menifee, CA",mdb-98,Riverside Transit Agency,,active,https://files.mobilitydatabase.org/mdb-98/latest.zip,0.673534845714004
+87004,"Temecula--Murrieta--Menifee, CA",tld-461,SunLine Transit Agency,,active,https://files.mobilitydatabase.org/tld-461/latest.zip,0.9231943953739946
+87004,"Temecula--Murrieta--Menifee, CA",mdb-2030,reLAXsan,,inactive,https://files.mobilitydatabase.org/mdb-2030/latest.zip,1.440245622715909
+87868,"Toledo, OH--MI",mdb-2216,Froggy Transportation,,active,https://files.mobilitydatabase.org/mdb-2216/latest.zip,0.15378767650000189
+87868,"Toledo, OH--MI",tld-1716_1,Toledo Area Regional Transit Authority,,active,https://files.mobilitydatabase.org/tld-1716_1/latest.zip,0.046831192245008424
+88732,"Tucson, AZ",mdb-2206,Cat Tran Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-2206/latest.zip,1.4302592172671218
+88732,"Tucson, AZ",mdb-156,Groome Transportation - Arizona Shuttle,,inactive,https://files.mobilitydatabase.org/mdb-156/latest.zip,6.089147785400194
+88732,"Tucson, AZ",ntd-91122,Regional Transportation Authority of Pima County,,active,https://files.mobilitydatabase.org/ntd-91122/latest.zip,1.293508447249405
+88732,"Tucson, AZ",mdb-2354,SunTran,,inactive,https://files.mobilitydatabase.org/mdb-2354/latest.zip,1.293630059555989
+88948,"Tulsa, OK",tld-235,Metropolitan Tulsa Transit Authority,,active,https://files.mobilitydatabase.org/tld-235/latest.zip,0.07331505681734399
+90892,"Virginia Beach--Norfolk, VA",mdb-224,Bay Transit,,active,https://files.mobilitydatabase.org/mdb-224/latest.zip,0.6514073316391211
+90892,"Virginia Beach--Norfolk, VA",mdb-2439,Bay Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2439/latest.zip,0.6514073316391211
+90892,"Virginia Beach--Norfolk, VA",mdb-473,Hampton Roads Transit (HRT),,active,https://files.mobilitydatabase.org/mdb-473/latest.zip,0.4240688260950024
+90892,"Virginia Beach--Norfolk, VA",mdb-3506,Virginia Breeze,,active,https://files.mobilitydatabase.org/mdb-3506/latest.zip,14.636577491984015
+90892,"Virginia Beach--Norfolk, VA",mdb-2438,Williamsburg Area Transit Authority,Flex,active,https://files.mobilitydatabase.org/mdb-2438/latest.zip,0.10610529579999861
+90892,"Virginia Beach--Norfolk, VA",mdb-2649,Williamsburg Area Transit Authority,,active,https://files.mobilitydatabase.org/mdb-2649/latest.zip,0.0654750120530004
+90892,"Virginia Beach--Norfolk, VA",mdb-474,Williamsburg Area Transit Authority (WATA),,inactive,https://files.mobilitydatabase.org/mdb-474/latest.zip,0.10610529579999861
+92242,"Washington--Arlington, DC--VA--MD",mdb-2936,Alexandria DOT,City of Alexandria,active,https://files.mobilitydatabase.org/mdb-2936/latest.zip,0.0
+92242,"Washington--Arlington, DC--VA--MD",mdb-482,Alexandria Transit Company (DASH),,active,https://files.mobilitydatabase.org/mdb-482/latest.zip,0.007309833349001135
+92242,"Washington--Arlington, DC--VA--MD",mdb-2297,Amtrak Vermonter,,active,https://files.mobilitydatabase.org/mdb-2297/latest.zip,35.193856359850066
+92242,"Washington--Arlington, DC--VA--MD",ntd-30129,Anne Arundel County,,inactive,https://files.mobilitydatabase.org/ntd-30129/latest.zip,0.08215293736528079
+92242,"Washington--Arlington, DC--VA--MD",mdb-485,Arlington Transit,,active,https://files.mobilitydatabase.org/mdb-485/latest.zip,0.009708120504000703
+92242,"Washington--Arlington, DC--VA--MD",mdb-2434,Arlington Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2434/latest.zip,0.0
+92242,"Washington--Arlington, DC--VA--MD",mdb-479,Charles County VanGo,,inactive,https://files.mobilitydatabase.org/mdb-479/latest.zip,0.13924658906400028
+92242,"Washington--Arlington, DC--VA--MD",mdb-2223,DC Streetcar,,inactive,https://files.mobilitydatabase.org/mdb-2223/latest.zip,8.888391744509584e-05
+92242,"Washington--Arlington, DC--VA--MD",mdb-2885,Fairfax CUE Bus (CUE),,active,https://files.mobilitydatabase.org/mdb-2885/latest.zip,0.003117328306747934
+92242,"Washington--Arlington, DC--VA--MD",mdb-483,Fairfax Connector,,active,https://files.mobilitydatabase.org/mdb-483/latest.zip,0.14979628804799733
+92242,"Washington--Arlington, DC--VA--MD",mdb-3433,Fredericksburg Regional Transit,,active,https://www.fredericksburgva.gov/DocumentCenter/View/31122/FXBGO-GTFS---CY2026,0.057824939781000534
+92242,"Washington--Arlington, DC--VA--MD",mdb-1053,Loudoun County Transit,,active,https://files.mobilitydatabase.org/mdb-1053/latest.zip,0.4799532796679936
+92242,"Washington--Arlington, DC--VA--MD",mdb-466,Maryland Transit Administration,Local Bus,active,https://files.mobilitydatabase.org/mdb-466/latest.zip,0.26447652121800397
+92242,"Washington--Arlington, DC--VA--MD",mdb-467,Maryland Transit Administration,Commuter Bus,active,https://files.mobilitydatabase.org/mdb-467/latest.zip,2.054075400393987
+92242,"Washington--Arlington, DC--VA--MD",mdb-468,Maryland Transit Administration,MARC Train,active,https://files.mobilitydatabase.org/mdb-468/latest.zip,1.243641480972002
+92242,"Washington--Arlington, DC--VA--MD",mdb-488,Montgomery County Department of Transportation (Ride On),,active,https://files.mobilitydatabase.org/mdb-488/latest.zip,0.19629684857300123
+92242,"Washington--Arlington, DC--VA--MD",mdb-1156,OmniRide,,active,https://files.mobilitydatabase.org/mdb-1156/latest.zip,0.8900018991109991
+92242,"Washington--Arlington, DC--VA--MD",mdb-496,Peter Pan,,inactive,https://files.mobilitydatabase.org/mdb-496/latest.zip,27.063295812614033
+92242,"Washington--Arlington, DC--VA--MD",mdb-477,Prince George's County (The Bus),,active,https://files.mobilitydatabase.org/mdb-477/latest.zip,0.12441197521900431
+92242,"Washington--Arlington, DC--VA--MD",mdb-489,Regional Transportation Agency of Central Maryland (RTA),,active,https://files.mobilitydatabase.org/mdb-489/latest.zip,0.21998166230400393
+92242,"Washington--Arlington, DC--VA--MD",tld-5863,Rochester Institute of Technology,,active,https://files.mobilitydatabase.org/tld-5863/latest.zip,62.79447555915352
+92242,"Washington--Arlington, DC--VA--MD",mdb-3506,Virginia Breeze,,active,https://files.mobilitydatabase.org/mdb-3506/latest.zip,14.636577491984015
+92242,"Washington--Arlington, DC--VA--MD",tld-61,Virginia Railway Express,,active,https://files.mobilitydatabase.org/tld-61/latest.zip,0.3506106987316962
+92242,"Washington--Arlington, DC--VA--MD",mdb-621,Virginia Regional Transit,,active,https://files.mobilitydatabase.org/mdb-621/latest.zip,1.251042212661466
+92242,"Washington--Arlington, DC--VA--MD",mdb-2445,Virginia Regional Transit,Flex,active,https://files.mobilitydatabase.org/mdb-2445/latest.zip,1.251042212661466
+92242,"Washington--Arlington, DC--VA--MD",mdb-1846,Washington Metropolitan Area Transit Authority (WMATA),Bus,active,https://files.mobilitydatabase.org/mdb-1846/latest.zip,0.2979327200079956
+92242,"Washington--Arlington, DC--VA--MD",mdb-1847,Washington Metropolitan Area Transit Authority (WMATA),Rail,active,https://files.mobilitydatabase.org/mdb-1847/latest.zip,0.2294444823808431
+95077,"Wichita, KS",tld-395,Wichita Transit,,active,https://files.mobilitydatabase.org/tld-395/latest.zip,0.04134319762299914
+96670,"Winston-Salem, NC",ntd-40131,Davidson County Transportation Services,,active,https://files.mobilitydatabase.org/ntd-40131/latest.zip,0.023199590213001567
+96670,"Winston-Salem, NC",mdb-373,Piedmont Authority for Regional Transportation (PART),,active,https://files.mobilitydatabase.org/mdb-373/latest.zip,0.5820554188339998
+96670,"Winston-Salem, NC",mdb-3479,Winston Salem Transit Authority (WSTA),,active,https://files.mobilitydatabase.org/mdb-3479/latest.zip,0.03153431593800057
+97291,"Worcester, MA--CT",mdb-436,Coach Company,,inactive,https://files.mobilitydatabase.org/mdb-436/latest.zip,7.4271668752889966
+97291,"Worcester, MA--CT",mdb-553,Connecticut Transit,,active,https://files.mobilitydatabase.org/mdb-553/latest.zip,2.020108277909993
+97291,"Worcester, MA--CT",mdb-437,Massachusetts Bay Transportation Authority (MBTA),,active,https://files.mobilitydatabase.org/mdb-437/latest.zip,1.9126028335100067
+97291,"Worcester, MA--CT",mdb-1309,Massachusetts Ferry Service,,inactive,https://files.mobilitydatabase.org/mdb-1309/latest.zip,8.340837728517018
+97291,"Worcester, MA--CT",mdb-439,MetroWest Regional Transit Authority (MWRTA),,active,https://files.mobilitydatabase.org/mdb-439/latest.zip,0.13714764302182203
+97291,"Worcester, MA--CT",mdb-433,Montachusett Regional Transit Authority (MART),,active,https://files.mobilitydatabase.org/mdb-433/latest.zip,0.44029471822405875
+97291,"Worcester, MA--CT",mdb-2416,Pioneer Valley Transit Authority (PVTA),,active,https://files.mobilitydatabase.org/mdb-2416/latest.zip,0.842845238851004
+97291,"Worcester, MA--CT",mdb-624,Rhode Island Public Transit Authority,,active,https://files.mobilitydatabase.org/mdb-624/latest.zip,0.4356078436320013
+97291,"Worcester, MA--CT",mdb-432,Worcester Regional Transit Authority (WRTA),,inactive,https://files.mobilitydatabase.org/mdb-432/latest.zip,0.15060295180853933
