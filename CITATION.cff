@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this atlas, please cite it as below."
+title: "City Connectivity: an atlas of the 100 largest US urban areas"
+abstract: >-
+  A simple, graph-theory study of the 100 largest US urban areas. It measures
+  how connected each one is, by street network and by transit, and whether
+  that depends on its size. It then asks whether better-connected areas emit
+  less travel carbon per person, and how central cities and their suburbs
+  differ. The code is under the MIT License. The result tables, charts and
+  documentation are under CC BY 4.0. The street measures come from
+  OpenStreetMap, so they carry the credit "© OpenStreetMap contributors" and,
+  as a database, stay under the Open Database License (ODbL) 1.0.
+authors:
+  - family-names: Heligas
+    given-names: Henry
+    affiliation: Independent researcher
+type: software
+repository-code: "https://github.com/henry-heligas/City_Atlas"
+doi: 10.5281/zenodo.24813601
+license: MIT
+keywords:
+  - street network
+  - public transit
+  - GTFS
+  - OpenStreetMap
+  - accessibility
+  - urban form
+  - connectivity index
+  - transport emissions
+  - United States

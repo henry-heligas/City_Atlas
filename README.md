@@ -53,6 +53,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python src/profiles.py         # a profile per urban area: outputs/report/cities/, and the profiles page's data
 .venv/bin/python src/render.py           # pictures of the street and transit graphs: outputs/report/atlas/ (~10 min)
 .venv/bin/python src/export_gpkg.py      # the same street graphs as GIS layers: outputs/gis/city_connectivity_atlas.gpkg (~7 min)
+.venv/bin/python src/tiles.py            # the website's pictures, one per square and transit origin: outputs/tiles/
 .venv/bin/python src/report.py           # outputs/report/REPORT.md
 ```
 
@@ -82,6 +83,7 @@ writes `outputs/validation.md` and exits non-zero on a failure.
 - `outputs/validation.md`: every check and its result
 - `outputs/report/atlas/`: each city's 20 street networks and its transit reach maps, and two sheets showing the scale from best to worst (METHODOLOGY.md, section 12)
 - `outputs/gis/city_connectivity_atlas.gpkg`: a GeoPackage for QGIS or ArcGIS, with the urban areas, the 2,000 squares, every street segment and intersection that was measured, and the tract centres, each with the published measures. A `layer_notes` table explains every layer and column. The script checks each square's counts against the published ones as it writes. The transit layers (`--transit`) wait until each agency's terms are checked
+- `outputs/tiles/`: the website's pictures, without text: one per square (`<urban area>-sqNN.webp`, best streets score first) and per transit origin. `tiles.json` holds their captions and review flags, and each square's place: the Census place its centre lies in, else its county, and the nearest named OpenStreetMap district or neighbourhood point (a nearby name, not an official boundary)
 - `outputs/report/cities/<urban area>.md`: one profile per urban area, listed by metro region in `README.md` there; `outputs/report/profiles/*.json` feed the profiles page (`src/profiles_page.html`)
 - `data/processed/cities.csv`: the sample, with population, density and VMT per person
 - `data/processed/point_metrics.csv`, `transit_points.csv`: one row per neighbourhood (and period)
@@ -91,11 +93,19 @@ writes `outputs/validation.md` and exits non-zero on a failure.
 - `data/processed/index.csv`: indicators, z-scores, pillars (logistics included), index and rank
 - `outputs/stage1_*`, `outputs/index_*`, `outputs/stage2_*`, `outputs/location_*`, `outputs/transit_periods.png`
 
+## How to cite
+
+Heligas, Henry. 2026. *City Connectivity: an atlas of the 100 largest US
+urban areas.* Zenodo. https://doi.org/10.5281/zenodo.24813601
+
+That DOI covers every version; each release also has its own, given on its
+Zenodo page. `CITATION.cff` holds the same details.
+
 ## Code and data availability
 
 The code is released under the MIT License (`LICENSE`). The repository also
-holds the results: `outputs/` (except the picture atlas,
-which `src/render.py` rebuilds) and the processed tables in `data/processed/`.
+holds the results: `outputs/` (except the pictures,
+which `src/render.py` and `src/tiles.py` rebuild) and the processed tables in `data/processed/`.
 The result tables, charts and documentation are under the Creative Commons
 Attribution 4.0 licence (CC BY 4.0). The street measures come from
 OpenStreetMap, so they also carry the credit "© OpenStreetMap contributors",

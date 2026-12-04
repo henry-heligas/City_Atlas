@@ -14,5 +14,8 @@ data/processed/*
 # src/render.py rebuilds.
 outputs/report/atlas/
 
+# The website's pictures, which src/tiles.py rebuilds.
+outputs/tiles/
+
 # The GeoPackage (about 0.5 GB) is published on Zenodo; src/export_gpkg.py rebuilds it.
 outputs/gis/

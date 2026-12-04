@@ -350,6 +350,7 @@ the report's "What changed" section compares the two.
 | Profiles | `profiles.py` | `outputs/report/cities/*.md`, `outputs/report/profiles/*.json` |
 | Pictures | `render.py` | `outputs/report/atlas/*.png` (section 12) |
 | GIS export | `export_gpkg.py` | `outputs/gis/city_connectivity_atlas.gpkg`: the street graphs of section 12 as layers, with each square's node and intersection counts checked against `point_metrics.csv` |
+| Website pictures | `tiles.py` | `outputs/tiles/*.webp` and `tiles.json`: the graphs of section 12 drawn without text on a dark ground; captions and place names are data, not drawn |
 | Report | `report.py` | `outputs/report/REPORT.md`, `outputs/transit_periods.png` |
 
 `./run_stage1.sh` runs all of it from the state extracts on, resuming and
