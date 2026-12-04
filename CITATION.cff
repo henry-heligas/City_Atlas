@@ -2,14 +2,17 @@ cff-version: 1.2.0
 message: "If you use this atlas, please cite it as below."
 title: "City Connectivity: an atlas of the 100 largest US urban areas"
 abstract: >-
-  A simple, graph-theory study of the 100 largest US urban areas. It measures
-  how connected each one is, by street network and by transit, and whether
-  that depends on its size. It then asks whether better-connected areas emit
-  less travel carbon per person, and how central cities and their suburbs
-  differ. The code is under the MIT License. The result tables, charts and
-  documentation are under CC BY 4.0. The street measures come from
-  OpenStreetMap, so they carry the credit "© OpenStreetMap contributors" and,
-  as a database, stay under the Open Database License (ODbL) 1.0.
+  A survey of the 100 largest US urban areas, scoring each on the
+  connectivity of its street network and its public transit. Larger urban
+  areas are better connected, mostly through transit. Better-connected areas
+  have fewer vehicle-miles per person, even with size, density, income and
+  freight activity held equal. With size and density held, that link runs
+  through transit, not street layout. On average, central cities are better
+  connected than their suburbs on every measure. The code is under the MIT
+  License. The result tables, charts and documentation are under CC BY 4.0.
+  The street measures come from OpenStreetMap, so they carry the credit
+  "© OpenStreetMap contributors" and, as a database, stay under the Open
+  Database License (ODbL) 1.0.
 authors:
   - family-names: Heligas
     given-names: Henry
