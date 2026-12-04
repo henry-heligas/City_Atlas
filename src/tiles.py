@@ -36,7 +36,8 @@ from transit import transit_fingerprint
 BG, LINE, FAINT = "#232326", "#ecebe4", "#48484a"
 DEAD, FOUR = "#ff6a3d", "#c8f31d"                     # less connected: orange; more connected: acid green
 REACH = ["#55555a", "#6b7a2c", "#a8c636", "#e9ff7a"]          # never .. all week
-LONG_LINK_M = 6000   # less-frequent links longer than this (express, commuter rail) are not drawn
+LONG_LINK_M = 6000   # less-frequent links longer than this (express, commuter rail) are drawn faint and dashed
+FREQ_LINE, OTHER_LINE, LONG_LINE = "#f4f3ec", "#8f8f93", "#e0a030"
 WEBP = {"quality": 80, "method": 6}
 
 
@@ -164,20 +165,22 @@ def transit_job(cfg, city, feed_ids, points, tracts, ring_w, ref, fp, rows, shap
         fig = plt.figure(figsize=(7, 7), dpi=110, facecolor=BG); ax = fig.add_axes([0, 0, 1, 1]); ax.set_facecolor(BG)
         i = int(np.flatnonzero(pts["point"].to_numpy() == p["point"])[0])
         render.draw_transit(ax, plane, keep, periods, i, o, txy, cor, ua_rings, c_rings, extent, cfg)
-        hidden = 0
-        for col in ax.collections:
+        n_long = 0
+        for col in list(ax.collections):
             if isinstance(col, LineCollection):
                 freq = col.get_linewidths()[0] >= 1
                 if not freq:
-                    segs = col.get_segments(); keep_s = [s for s in segs if np.hypot(*(s[-1] - s[0])) <= LONG_LINK_M]
-                    hidden = len(segs) - len(keep_s); col.set_segments(keep_s)
-                col.set_linewidth(1.6 if freq else 0.45); col.set_color("#f4f3ec" if freq else "#505054")
+                    segs = col.get_segments(); is_long = [np.hypot(*(s[-1] - s[0])) > LONG_LINK_M for s in segs]
+                    n_long = sum(is_long); col.set_segments([s for s, l in zip(segs, is_long) if not l])
+                    ax.add_collection(LineCollection([s for s, l in zip(segs, is_long) if l], colors=LONG_LINE, linewidths=0.6,
+                                                     linestyles=[(0, (1.5, 3.5))], alpha=0.5, zorder=2.5))
+                col.set_linewidth(0.9 if freq else 0.5); col.set_color(FREQ_LINE if freq else OTHER_LINE)
             elif len(col.get_offsets()): col.set_edgecolor(BG)
         for txt in ax.texts: txt.set_fontsize(13)
         f = f"{slug}-transit{j}.webp"
         fig.savefig(OUT / f, facecolor=BG, pil_kwargs=WEBP); plt.close(fig)
         out.append({"file": f, "label": label, "point": int(p["point"]), "score": float(p["transit_score"]),
-                    "reach": float(wk.loc[p["point"], "transit_reach"]), "long_links_hidden": int(hidden), "frequent_links": n_freq})
+                    "reach": float(wk.loc[p["point"], "transit_reach"]), "long_links_dashed": int(n_long), "frequent_links": n_freq})
     return slug, out, ""
 
 
