@@ -123,6 +123,7 @@ publisher. `config/config.yaml` lists the sources, and
 | Urban areas, tracts, population, commuting | US Census Bureau | Public domain |
 | Vehicle-miles (HM-72), special-event planning | Federal Highway Administration | Public domain |
 | Metro areas | Office of Management and Budget | Public domain |
+| Rail intermodal terminals | Bureau of Transportation Statistics, National Transportation Atlas Database (Intermodal Freight Facilities, Rail TOFC/COFC) | Public domain: data.gov's two records for it give CC0 1.0 and the U.S. Public Domain Mark |
 
 The GeoPackage is offered as a whole under the ODbL, © OpenStreetMap
 contributors, because its street layers are a database derived from
